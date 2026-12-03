@@ -10,6 +10,13 @@
   --><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sedzinfo&theme=github_dark" width="48.5%"/>
 </p>
 
+<!-- page views, clones, release downloads and GitHub Actions runs of the public repositories, drawn by
+     rghcard (https://github.com/sedzinfo/rghcard): .github/workflows/rghcard.yml redraws it every Monday
+     and keeps the history in rghcard-data/ -->
+<p align="center">
+  <img src="rghcard-dark.png" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
+</p>
+
 ---
 
 | Hyperlink | Summary |
