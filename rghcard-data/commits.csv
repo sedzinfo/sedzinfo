@@ -25,9 +25,9 @@
 "2026","sedzinfo","golemstockindices",FALSE,"R",112
 "2026","sedzinfo","golemworldbank",FALSE,"R",135
 "2026","sedzinfo","pwf",FALSE,"Python",122
-"2026","sedzinfo","rghcard",FALSE,"R",10
+"2026","sedzinfo","rghcard",FALSE,"R",12
 "2026","sedzinfo","rwf",FALSE,"R",383
-"2026","sedzinfo","sedzinfo",FALSE,NA,134
+"2026","sedzinfo","sedzinfo",FALSE,NA,135
 "2026","sedzinfo","sedzinfo.github.io",FALSE,"JavaScript",47
 "2026","sedzinfo","sedzinfo.r-universe.dev",FALSE,NA,1
 "2026","sedzinfo","shell_scripts",FALSE,"PowerShell",76
