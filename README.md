@@ -1,20 +1,13 @@
+<!-- the contributions (as the contribution graph counts them), commits and streaks, and the page views, clones,
+     release downloads and GitHub Actions runs of the public repositories, drawn by rghcard
+     (https://github.com/sedzinfo/rghcard): .github/workflows/rghcard.yml redraws both cards every Monday and
+     keeps the history in rghcard-data/ -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sedzinfo&theme=github_dark" width="100%"/>
+  <img src="rghcard-contributions-dark.png" alt="GitHub contributions of sedzinfo: contributions since joining GitHub and in the last 12 months, commits, current and longest streaks, contributions per month, and the languages by commits and by repositories" width="100%"/>
 </p>
 
-<!-- the two cards (340 px each) with a 20 px gap are as wide as the card above (700 px): 48.5% + 2.9% + 48.5%.
-     The comments between the images remove the spaces between them, which would make the row too wide. -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sedzinfo&theme=github_dark" width="48.5%"/><!--
-  --><img src="spacer.svg" width="3%"/><!--
-  --><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sedzinfo&theme=github_dark" width="48.5%"/>
-</p>
-
-<!-- page views, clones, release downloads and GitHub Actions runs of the public repositories, drawn by
-     rghcard (https://github.com/sedzinfo/rghcard): .github/workflows/rghcard.yml redraws it every Monday
-     and keeps the history in rghcard-data/ -->
-<p align="center">
-  <img src="rghcard-dark.png" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
+  <img src="rghcard-stats-dark.png" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
 </p>
 
 ---
@@ -78,10 +71,4 @@
   <a href="https://sedzinfo.r-universe.dev/datasets"><img alt="r-universe datasets" src="https://sedzinfo.r-universe.dev/badges/:datasets" /></a>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=sedzinfo&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sedzinfo&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" width="1100"/>
 </p>
