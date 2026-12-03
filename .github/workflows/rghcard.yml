@@ -10,7 +10,7 @@ name: rghcard
 
 on:
   schedule:
-    - cron: "17 5 * * 1"     # in UTC; at least weekly, as GitHub keeps the traffic for 14 days
+    - cron: "17 5 * * *"     # in UTC; at least weekly, as GitHub keeps the traffic for 14 days
   workflow_dispatch:
 
 permissions:
