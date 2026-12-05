@@ -37,13 +37,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-code-dark.svg"/>
-    <img src="rghcard-code-light.svg" alt="GitHub code of sedzinfo: the size of the code, languages, stars, forks and watchers, the languages by code size, the stars at the end of each month and the largest repositories" width="100%"/>
-  </picture>
-</p>
-
 ---
 
 | Hyperlink | Summary |
