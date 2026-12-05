@@ -30,11 +30,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-actions-dark.svg"/>
-    <img src="rghcard-actions-light.svg" alt="GitHub Actions of sedzinfo: runs, the share that succeeded, failed runs, run time and workflows, the runs per day, the busiest workflows and the run time by repository" width="100%"/>
-  </picture>
 </p>
 
 ---
