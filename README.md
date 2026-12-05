@@ -18,13 +18,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-activity-dark.svg"/>
-    <img src="rghcard-activity-light.svg" alt="GitHub activity of sedzinfo: pull requests, issues, reviews, new repositories and followers, the contributions by type and by weekday, and the most committed repositories" width="100%"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="rghcard-visitors-dark.svg"/>
     <img src="rghcard-visitors-light.svg" alt="GitHub visitors of sedzinfo: unique visitors, page views, unique cloners, referring sites and the repositories visited, the visitors per day, the referring sites and the most viewed pages" width="100%"/>
   </picture>
