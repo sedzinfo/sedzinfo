@@ -31,3 +31,4 @@ jobs:
       - uses: sedzinfo/rghcard@v0
         with:
           token: ${{ secrets.RGHCARD_TOKEN }}
+          cards: contributions stats visitors   # the cards the README shows

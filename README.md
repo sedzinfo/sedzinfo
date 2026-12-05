@@ -1,5 +1,5 @@
-<!-- the six cards of rghcard (https://github.com/sedzinfo/rghcard): contributions, statistics, activity,
-     visitors, GitHub Actions and code, in the mode of whoever views the profile: <picture> shows the
+<!-- three cards of rghcard (https://github.com/sedzinfo/rghcard): contributions, statistics and
+     visitors, in the mode of whoever views the profile: <picture> shows the
      -dark.svg card in dark mode and the -light.svg one otherwise. .github/workflows/rghcard.yml redraws
      them every day, in both modes, and keeps the history in rghcard-data/ -->
 <p align="center">
