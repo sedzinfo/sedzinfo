@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="GitHub activity of sedzinfo" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>GitHub activity of sedzinfo</title>
+<desc>Pull requests: 3 (since Jul 2017), Issues: 5 (since Jul 2017), Reviews: 0 (since Jul 2017), New repositories: 21 (since Jul 2017), Followers: 3 (following 9), 20 Jul 2017 – 5 Dec 2026.</desc>
+<rect x="0.5" y="0.5" width="899" height="489" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="46" font-size="20" fill="#1f2328"><tspan font-weight="600">sedzinfo</tspan><tspan dx="7" fill="#59636e">· GitHub activity</tspan></text>
+<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">20 Jul 2017 – 5 Dec 2026</text>
+<text x="24.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Pull requests</text>
+<text x="24.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">3</text>
+<text x="24.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">since Jul 2017</text>
+<line x1="194.4" y1="76" x2="194.4" y2="146" stroke="#d1d9e0" stroke-width="1"/>
+<text x="210.4" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Issues</text>
+<text x="210.4" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">5</text>
+<text x="210.4" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">since Jul 2017</text>
+<line x1="364.8" y1="76" x2="364.8" y2="146" stroke="#d1d9e0" stroke-width="1"/>
+<text x="380.8" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Reviews</text>
+<text x="380.8" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">0</text>
+<text x="380.8" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">since Jul 2017</text>
+<line x1="535.2" y1="76" x2="535.2" y2="146" stroke="#d1d9e0" stroke-width="1"/>
+<text x="551.2" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">New repositories</text>
+<text x="551.2" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">21</text>
+<text x="551.2" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">since Jul 2017</text>
+<line x1="705.6" y1="76" x2="705.6" y2="146" stroke="#d1d9e0" stroke-width="1"/>
+<text x="721.6" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Followers</text>
+<text x="721.6" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">3</text>
+<text x="721.6" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">following 9</text>
+<text x="24.0" y="190.0" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Contributions by type</text>
+<text x="24.0" y="207.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">since Jul 2017</text>
+<path d="M236.13,266.48 A51.53,51.53 0 0 1 250.49,367.19 L246.43,353.23 A37.00,37.00 0 0 0 236.13,281.01 Z" fill="#257de0"><title>Commits: 2,186 contributions (45.5%)</title></path>
+<path d="M246.67,368.23 A51.53,51.53 0 1 1 234.13,266.48 L234.13,281.01 A37.00,37.00 0 1 0 243.14,354.12 Z" fill="#59636e"><title>Private: 2,590 contributions (53.9%)</title></path>
+<text x="235.1" y="319.0" font-size="18" font-weight="600" fill="#1f2328" text-anchor="middle">4.8K</text>
+<text x="235.1" y="333.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">contributions</text>
+<rect x="24.0" y="269.0" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="40.0" y="278.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">Commits</text>
+<text x="171.6" y="278.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">45.5%</text>
+<rect x="24.0" y="291.0" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="40.0" y="300.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">Pull requests</text>
+<text x="171.6" y="300.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">0.1%</text>
+<rect x="24.0" y="313.0" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="40.0" y="322.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">Issues</text>
+<text x="171.6" y="322.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">0.1%</text>
+<rect x="24.0" y="335.0" width="10" height="10" rx="2" fill="#ee7fac"/>
+<text x="40.0" y="344.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">New repos</text>
+<text x="171.6" y="344.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">0.4%</text>
+<rect x="24.0" y="357.0" width="10" height="10" rx="2" fill="#59636e"/>
+<text x="40.0" y="366.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">Private</text>
+<text x="171.6" y="366.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">53.9%</text>
+<text x="318.7" y="190.0" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Contributions by weekday</text>
+<text x="318.7" y="207.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">per weekday, Dec 2025 – Nov 2026</text>
+<line x1="342.7" y1="420.0" x2="581.3" y2="420.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="336.7" y="423.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">0</text>
+<line x1="342.7" y1="373.0" x2="581.3" y2="373.0" stroke="#eff2f5" stroke-width="1"/>
+<text x="336.7" y="376.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">200</text>
+<line x1="342.7" y1="326.0" x2="581.3" y2="326.0" stroke="#eff2f5" stroke-width="1"/>
+<text x="336.7" y="329.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">400</text>
+<line x1="342.7" y1="279.0" x2="581.3" y2="279.0" stroke="#eff2f5" stroke-width="1"/>
+<text x="336.7" y="282.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">600</text>
+<line x1="342.7" y1="232.0" x2="581.3" y2="232.0" stroke="#eff2f5" stroke-width="1"/>
+<text x="336.7" y="235.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">800</text>
+<path d="M347.71,420.00 V243.99 A4.00,4.00 0 0 1 351.71,239.99 H367.71 A4.00,4.00 0 0 1 371.71,243.99 V420.00 Z" fill="#257de0"><title>Mon: 766 contributions</title></path>
+<path d="M381.81,420.00 V316.37 A4.00,4.00 0 0 1 385.81,312.37 H401.81 A4.00,4.00 0 0 1 405.81,316.37 V420.00 Z" fill="#257de0"><title>Tue: 458 contributions</title></path>
+<path d="M415.90,420.00 V302.98 A4.00,4.00 0 0 1 419.90,298.98 H435.90 A4.00,4.00 0 0 1 439.90,302.98 V420.00 Z" fill="#257de0"><title>Wed: 515 contributions</title></path>
+<path d="M450.00,420.00 V281.59 A4.00,4.00 0 0 1 454.00,277.59 H470.00 A4.00,4.00 0 0 1 474.00,281.59 V420.00 Z" fill="#257de0"><title>Thu: 606 contributions</title></path>
+<path d="M484.10,420.00 V314.25 A4.00,4.00 0 0 1 488.10,310.25 H504.10 A4.00,4.00 0 0 1 508.10,314.25 V420.00 Z" fill="#257de0"><title>Fri: 467 contributions</title></path>
+<path d="M518.19,420.00 V349.50 A4.00,4.00 0 0 1 522.19,345.50 H538.19 A4.00,4.00 0 0 1 542.19,349.50 V420.00 Z" fill="#257de0"><title>Sat: 317 contributions</title></path>
+<path d="M552.29,420.00 V338.69 A4.00,4.00 0 0 1 556.29,334.69 H572.29 A4.00,4.00 0 0 1 576.29,338.69 V420.00 Z" fill="#257de0"><title>Sun: 363 contributions</title></path>
+<text x="359.7" y="234.0" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">766</text>
+<text x="359.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Mon</text>
+<text x="393.8" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Tue</text>
+<text x="427.9" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Wed</text>
+<text x="462.0" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Thu</text>
+<text x="496.1" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Fri</text>
+<text x="530.2" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Sat</text>
+<text x="564.3" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">Sun</text>
+<text x="613.3" y="190.0" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Most committed repositories</text>
+<text x="613.3" y="207.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">commits, since Jul 2017</text>
+<text x="613.3" y="238.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rwf</text>
+<path d="M613.33,245.00 H844.20 A4.00,4.00 0 0 1 848.20,249.00 V251.00 A4.00,4.00 0 0 1 844.20,255.00 H613.33 Z" fill="#257de0"><title>rwf: 521 commits</title></path>
+<text x="854.2" y="254.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">521</text>
+<text x="613.3" y="278.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">vignettes</text>
+<path d="M613.33,285.00 H743.67 A4.00,4.00 0 0 1 747.67,289.00 V291.00 A4.00,4.00 0 0 1 743.67,295.00 H613.33 Z" fill="#257de0"><title>vignettes: 298 commits</title></path>
+<text x="753.7" y="294.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">298</text>
+<text x="613.3" y="318.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">pwf</text>
+<path d="M613.33,325.00 H704.90 A4.00,4.00 0 0 1 708.90,329.00 V331.00 A4.00,4.00 0 0 1 704.90,335.00 H613.33 Z" fill="#257de0"><title>pwf: 212 commits</title></path>
+<text x="714.9" y="334.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">212</text>
+<text x="613.3" y="358.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">sedzinfo</text>
+<path d="M613.33,365.00 H700.85 A4.00,4.00 0 0 1 704.85,369.00 V371.00 A4.00,4.00 0 0 1 700.85,375.00 H613.33 Z" fill="#257de0"><title>sedzinfo: 203 commits</title></path>
+<text x="710.8" y="374.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">203</text>
+<text x="613.3" y="398.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">golemworldbank</text>
+<path d="M613.33,405.00 H670.19 A4.00,4.00 0 0 1 674.19,409.00 V411.00 A4.00,4.00 0 0 1 670.19,415.00 H613.33 Z" fill="#257de0"><title>golemworldbank: 135 commits</title></path>
+<text x="680.2" y="414.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">135</text>
+<text x="24.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">Contributions as the contribution graph of the GitHub profile counts them.</text>
+<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">rghcard · updated 5 Dec 2026</text>
+</svg>

@@ -1,28 +1,47 @@
 <!-- the six cards of rghcard (https://github.com/sedzinfo/rghcard): contributions, statistics, activity,
-     visitors, GitHub Actions and code. .github/workflows/rghcard.yml redraws them every day, as SVG, and
-     keeps the history in rghcard-data/ -->
+     visitors, GitHub Actions and code, in the mode of whoever views the profile: <picture> shows the
+     -dark.svg card in dark mode and the -light.svg one otherwise. .github/workflows/rghcard.yml redraws
+     them every day, in both modes, and keeps the history in rghcard-data/ -->
 <p align="center">
-  <img src="rghcard-contributions-dark.svg" alt="GitHub contributions of sedzinfo: contributions since joining GitHub and in the last 12 months, commits, current and longest streaks, contributions per month, and the languages by commits and by repositories" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-contributions-dark.svg"/>
+    <img src="rghcard-contributions-light.svg" alt="GitHub contributions of sedzinfo: contributions since joining GitHub and in the last 12 months, commits, current and longest streaks, contributions per month, and the languages by commits and by repositories" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="rghcard-stats-dark.svg" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-stats-dark.svg"/>
+    <img src="rghcard-stats-light.svg" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="rghcard-activity-dark.svg" alt="GitHub activity of sedzinfo: pull requests, issues, reviews, new repositories and followers, the contributions by type and by weekday, and the most committed repositories" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-activity-dark.svg"/>
+    <img src="rghcard-activity-light.svg" alt="GitHub activity of sedzinfo: pull requests, issues, reviews, new repositories and followers, the contributions by type and by weekday, and the most committed repositories" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="rghcard-visitors-dark.svg" alt="GitHub visitors of sedzinfo: unique visitors, page views, unique cloners, referring sites and the repositories visited, the visitors per day, the referring sites and the most viewed pages" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-visitors-dark.svg"/>
+    <img src="rghcard-visitors-light.svg" alt="GitHub visitors of sedzinfo: unique visitors, page views, unique cloners, referring sites and the repositories visited, the visitors per day, the referring sites and the most viewed pages" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="rghcard-actions-dark.svg" alt="GitHub Actions of sedzinfo: runs, the share that succeeded, failed runs, run time and workflows, the runs per day, the busiest workflows and the run time by repository" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-actions-dark.svg"/>
+    <img src="rghcard-actions-light.svg" alt="GitHub Actions of sedzinfo: runs, the share that succeeded, failed runs, run time and workflows, the runs per day, the busiest workflows and the run time by repository" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="rghcard-code-dark.svg" alt="GitHub code of sedzinfo: the size of the code, languages, stars, forks and watchers, the languages by code size, the stars at the end of each month and the largest repositories" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="rghcard-code-dark.svg"/>
+    <img src="rghcard-code-light.svg" alt="GitHub code of sedzinfo: the size of the code, languages, stars, forks and watchers, the languages by code size, the stars at the end of each month and the largest repositories" width="100%"/>
+  </picture>
 </p>
 
 ---

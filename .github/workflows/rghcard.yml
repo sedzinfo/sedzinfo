@@ -27,8 +27,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # v0 is the latest release of rghcard 0.x; the README of https://github.com/sedzinfo/rghcard
-      # lists what else `with` can set
+      # lists what else `with` can set. The cards come in both modes, dark and light, by default
       - uses: sedzinfo/rghcard@v0
         with:
           token: ${{ secrets.RGHCARD_TOKEN }}
-          themes: dark
