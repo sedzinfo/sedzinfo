@@ -55,8 +55,8 @@
 | [Big Five Personality Test](https://sedzinfo-golemcat.share.connect.posit.cloud/) | Adaptive Big Five test (IPIP-50, IRT scoring) with percentiles and a PDF report |
 | [WorldBank WDI](https://sedzinfo.shinyapps.io/golemworldbank/) | Interactive Financial Indicators Explorer for 100 + Countries since 1960 |
 | [Eurostat Indicators](https://sedzinfo.shinyapps.io/golemeurostat/) | Indicators of the EU, EFTA and candidate countries and the regions of Europe: comparisons, pyramids, maps |
-| [IRT ICC MLE EAP MAP Visualisations](https://sedzinfo-golemirt.share.connect.posit.cloud/) | Interactive educational visualization tool for IRT functions |
-| [Pimoroni Enviro](https://sedzinfo-golemenviro.share.connect.posit.cloud/) | Prometheus Plotly real time visualisations for Enviro and enviro plus sensors |
+| [IRT ICC MLE EAP MAP Visualizations](https://sedzinfo-golemirt.share.connect.posit.cloud/) | Interactive educational visualization tool for IRT functions |
+| [Pimoroni Enviro](https://sedzinfo-golemenviro.share.connect.posit.cloud/) | Prometheus Plotly real time visualizations for Enviro and enviro plus sensors |
 | [Crypto Timeseries](https://sedzinfo-golemcrypto.share.connect.posit.cloud/) | Crypto real time exchange rate data visualizations |
 | [Stock Market Indices](https://sedzinfo-golemstockindices.share.connect.posit.cloud/) | Major stock market indices of the US, Europe and Asia |
 |🖥️ Dashboards |  |
