@@ -34,7 +34,15 @@ report_correlation<-function(x,y=NULL,method="pearson",alpha=.05,file=NULL) {
 ```
 
 - Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_`,
-  `get_`. Charts are `plot_`, not `draw_`.
+  `get_`. Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
+  not `plot.something`.
+  - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
+    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as tables
+    (`report_correlation()`), `generate_` new data, matrices or strings (`generate_data()`). What
+    the function works on comes after the verb, all lowercase.
+  - A family of related functions can share a prefix instead: `str_` for text helpers, as in
+    stringr (`str_pad()`, `str_wrap()`), or `operation_` for set operations (`operation_and()`,
+    `operation_or()`).
 - Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Column names
   that ggplot2 uses are set to `NULL` at the top, as `Var1<-Var2<-value<-NULL` above.
 - Several results come back as a named list.
