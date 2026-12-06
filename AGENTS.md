@@ -92,5 +92,62 @@ not
 
 ## Repositories
 
+- Every repository has a `.gitignore`, even if nothing in it needs ignoring.
 - The `.gitignore` of every repository lists `.RData` and `.Rhistory`, so R session files are never
   committed. A new repository gets both lines too.
+
+## Working with me
+
+- Leave your changes uncommitted. I commit and push them myself, often while you are still working.
+  Don't make branches or pull requests unless I ask.
+- Ask me before a step that is hard to undo or that others will see, such as renaming a repository
+  or a released function, making a repository public or publishing a release.
+- Don't delete files, data or commented-out code, even when nothing seems to use them: some of it is
+  work I haven't published yet. A cleanup removes only code that has no effect. List the rest and
+  let me decide.
+
+## Packages, apps and sites
+
+- I am the only author. Others are thanked in an `## Acknowledgments` section, the About tab of an
+  app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb","cph")` for code that
+  was adapted, never `aut`. They are not in the citation. Citing their papers in a references list
+  is fine.
+- My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
+  The CITATION.cff files stay as they are.
+- Don't add LinkedIn to my sites or their markup.
+- Sites and apps work on phones too.
+- Rename functions outright: keep the old name as a deprecated alias only if other people use the
+  package.
+- Shiny apps follow the golem layout of golemworldbank: `app_ui.R`, `app_server.R`, `run_app.R`,
+  one `mod_*.R` per tab, `fct_*.R` for logic and plots, and `utils_helpers.R`. Each app stays
+  independent and keeps its own copy of the functions it shares with other apps.
+- A package that marks its internal functions `@noRd` keeps doing so.
+- READMEs install with pak: `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")`
+  for the release tarball and `pak::local_install()` in a clone. The tarball link has the version
+  in it, so a version bump updates the README in the same commit.
+- The badges at the end of a README, in order: R-universe, Stars, Watchers, Repo Size, Open Issues,
+  Forks, Last Commit, Contributors, License, Workflow Status, R-CMD-check.
+- rwf has two READMEs, `README.md` and `rwf/README.md`: keep them the same.
+
+## pwf
+
+- pwf is the Python port of rwf, and rwf is the original. Use rwf's names exactly: functions,
+  arguments and output columns. When the results differ, R is right.
+- Fixing a misspelled name in rwf means fixing it in pwf too.
+
+## shell_scripts
+
+- Each script comes as a bash `.sh` and a PowerShell `.ps1` with the same arguments, output and exit
+  codes, so it runs on Linux and Windows. Copy the patterns of the existing pairs.
+- A `.ps1` file is plain ASCII and works in both Windows PowerShell 5.1 and PowerShell 7.
+- Scripts that run once go in `setup/`, which is not on the PATH.
+- Each script gets a row in the README's table and a section of its own.
+
+## vignettes
+
+- Plots fill the text width: `quarto/_shared/_figures.yml` makes them 7 in wide. In a chunk, change
+  only `fig.height`. Hand-made ggplots use `base_size` 10 or more, text size 8 or more and
+  `geom_text` size 2.8 or more.
+- The front matter of a page has only `title`, `description` and `author`.
+- A page sources `code_rwf.R` only when it calls rwf functions.
+- Render the sites locally with `render.R` before I push, so CI doesn't have to run pages again.
