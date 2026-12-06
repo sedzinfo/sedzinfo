@@ -89,3 +89,8 @@ and plain:
 `myfunction(argument_1="something",argument2="something_else")`
 not
 `myfunction("something","something_else")`
+
+## Repositories
+
+- The `.gitignore` of every repository lists `.RData` and `.Rhistory`, so R session files are never
+  committed. A new repository gets both lines too.
