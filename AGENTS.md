@@ -83,3 +83,9 @@ and plain:
   Help pages); `## What it does`; `## Installation` in steps (1. Install R, 2. Install RStudio or
   Positron, 3. Install the package: from R-universe, GitHub, the release tarball or a clone);
   `## Usage`; `## Screenshots`; then the badges, the R-universe badge first.
+
+## Examples in documentation
+- functions arguments are defined explicitly in examples and documentation
+`myfunction(argument_1="something",argument2="something_else")`
+not
+`myfunction("something","something_else")`
