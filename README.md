@@ -51,6 +51,7 @@
 | [Radiation (β, γ) and Gas Sensors Timeseries](https://sedzinfo.grafana.net/public-dashboards/3cb2f6f229204ffc970aee36f41bb3f6) | Grafana dashboards: Radiation and gas sensors data exporter |
 | [Enviro](https://sedzinfo.grafana.net/public-dashboards/ef4111089eb74c56ad96ce3b082cc55a) | Grafana dashboards: Pimoroni enviro data exporter |
 | [Enviro Plus](https://sedzinfo.grafana.net/public-dashboards/425b920caf1b48dfb15fc829d322e949) | Grafana dashboards: Pimoroni enviro plus data exporter |
+| [GitHub Repositories](https://sedzinfo.grafana.net/public-dashboards/3e21116073fe4075a6b28044a82eb2de) | Grafana dashboards: commits, commit activity and CI workflows of the public repositories |
 |👤 Social Profiles |  |
 | [500px (Photography)](https://500px.com/sedzinfo) | |
 
