@@ -137,6 +137,15 @@ not
   Forks, Last Commit, Contributors, License, Workflow Status, R-CMD-check.
 - rwf has two READMEs, `README.md` and `rwf/README.md`: keep them the same.
 
+## rwf
+
+- I work on rwf's R code only in `rwf/working_functions`, and I copy the changes to `rwf/rwf/R`
+  myself: `generate_package.R` copies the files and runs `document()`, which remakes `rwf/rwf/man`.
+  Don't edit or copy files into `rwf/rwf/R` or `rwf/rwf/man`. To test a change, install a copy of
+  the package outside the repository.
+- Normally, work only in `rwf/working_functions`, and in `rwf/rwf/tests/testthat` for the tests.
+  Change pwf and the copies of rwf in vignettes only when I ask.
+
 ## pwf
 
 - pwf is the Python port of rwf, and rwf is the original. Use rwf's names exactly: functions,
