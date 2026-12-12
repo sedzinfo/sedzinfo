@@ -112,11 +112,15 @@ not
 - Every repository has a `.gitignore`, even if nothing in it needs ignoring.
 - The `.gitignore` of every repository lists `.RData` and `.Rhistory`, so R session files are never
   committed. A new repository gets both lines too.
+- Every repository has a `TODO.md` at its root. When you work in a repository, write the problems
+  you find there, even ones you don't fix. The file lists only what remains to be done: when you
+  fix a problem, take it out, and if part of it is left, write that part. Keep the file up to date
+  before you finish, and read it when you start. If a repository has no `TODO.md`, make one.
 
 ## Working with me
 
-- Leave your changes uncommitted. I commit and push them myself, often while you are still working.
-  Don't make branches or pull requests unless I ask.
+- Leave your changes uncommitted, and never push. I commit and push them myself, often while you
+  are still working. Don't make branches or pull requests unless I ask.
 - Ask me before a step that is hard to undo or that others will see, such as renaming a repository
   or a released function, making a repository public or publishing a release.
 - Don't delete files, data or commented-out code, even when nothing seems to use them: some of it is
