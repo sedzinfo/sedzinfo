@@ -6,28 +6,39 @@ don't reformat it.
 
 ## R code
 
-- please add spaces around `<-`, `=`, `==` and the other operators, and after commas.
-- `if (` , `for (` with one, a space before `{`, and `} else {`.
-- Double quotes, `TRUE` and `FALSE` in full, and an explicit `return()` at the end of a function.
-- Two spaces of indentation. A long call breaks after a comma, with the next lines aligned under its
-  first argument. In ggplot2, `+` ends the line and the next layer is indented two spaces.
+- Format R code as `styler::tidyverse_style()` does (since 2026-12-12):
+  - spaces around `<-`, `=`, `==` and the other operators, and after commas;
+  - `if (`, `for (`, a space before `{`, and `} else {`;
+  - double quotes and two spaces of indentation;
+  - a call that doesn't fit on one line puts each argument on a line of its own, indented two
+    spaces, and `)` on its own line;
+  - in ggplot2, ` +` ends the line and the next layer is indented two spaces.
+- Style only the code you write or change, for example with
+  `styler::style_text(text = code, style = styler::tidyverse_style)`. Don't run styler over whole
+  files or packages unless I ask: that reformats code I didn't ask you to change.
+- styler leaves these to you: `TRUE` and `FALSE` in full, not `T` and `F`, and an explicit
+  `return()` at the end of a function.
 
 ```r
 report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, file = NULL) {
   Var1 <- Var2 <- value <- NULL
   result <- psych::corr.test(x, y, method = method, alpha = alpha)
-  if(length(result$n) == 1) {
+  if (length(result$n) == 1) {
     names(result$n) <- "n"
   } else {
     result$n <- data.frame(result$n)
   }
   for (i in seq_len(ncol(x))) {
-    x[, i]<-as.numeric(x[, i])
+    x[, i] <- as.numeric(x[, i])
   }
-  plot<-ggplot(df, aes(x = Var1, y = Var2, fill = value))+
-    geom_tile(color = "white")+
+  table <- data.frame(
+    variable = names(x),
+    mean = colMeans(x)
+  )
+  plot <- ggplot(df, aes(x = Var1, y = Var2, fill = value)) +
+    geom_tile(color = "white") +
     theme_bw(base_size = base_size)
-  return(list(result = result, plot = plot))
+  return(list(result = result, table = table, plot = plot))
 }
 ```
 
@@ -42,7 +53,7 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
     stringr (`str_pad()`, `str_wrap()`), or `operation_` for set operations (`operation_and()`,
     `operation_or()`).
 - Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Column names
-  that ggplot2 uses are set to `NULL` at the top, as `Var1<-Var2<-value<-NULL` above.
+  that ggplot2 uses are set to `NULL` at the top, as `Var1 <- Var2 <- value <- NULL` above.
 - Several results come back as a named list.
 - Sections of a file start with a banner of 90 `#`:
 
