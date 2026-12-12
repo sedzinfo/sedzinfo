@@ -6,34 +6,32 @@ don't reformat it.
 
 ## R code
 
-Compact, as in rwf:
-
-- No spaces around `<-`, `=`, `==` and the other operators, or after commas.
-- `if(` without a space, `for (` with one, a space before `{`, and `} else {`.
+- please add spaces around `<-`, `=`, `==` and the other operators, and after commas.
+- `if (` , `for (` with one, a space before `{`, and `} else {`.
 - Double quotes, `TRUE` and `FALSE` in full, and an explicit `return()` at the end of a function.
 - Two spaces of indentation. A long call breaks after a comma, with the next lines aligned under its
   first argument. In ggplot2, `+` ends the line and the next layer is indented two spaces.
 
 ```r
-report_correlation<-function(x,y=NULL,method="pearson",alpha=.05,file=NULL) {
-  Var1<-Var2<-value<-NULL
-  result<-psych::corr.test(x,y,method=method,alpha=alpha)
-  if(length(result$n)==1) {
-    names(result$n)<-"n"
+report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, file = NULL) {
+  Var1 <- Var2 <- value <- NULL
+  result <- psych::corr.test(x, y, method = method, alpha = alpha)
+  if(length(result$n) == 1) {
+    names(result$n) <- "n"
   } else {
-    result$n<-data.frame(result$n)
+    result$n <- data.frame(result$n)
   }
   for (i in seq_len(ncol(x))) {
-    x[,i]<-as.numeric(x[,i])
+    x[, i]<-as.numeric(x[, i])
   }
-  plot<-ggplot(df,aes(x=Var1,y=Var2,fill=value))+
-    geom_tile(color="white")+
-    theme_bw(base_size=base_size)
-  return(list(result=result,plot=plot))
+  plot<-ggplot(df, aes(x = Var1, y = Var2, fill = value))+
+    geom_tile(color = "white")+
+    theme_bw(base_size = base_size)
+  return(list(result = result, plot = plot))
 }
 ```
 
-- Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_`,
+- Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_` exchept `str_` which denotes a string manipulation. let me know if you think a nice verb name for this ,
   `get_`. Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
   not `plot.something`.
   - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
@@ -73,7 +71,7 @@ and plain:
 #' @keywords correlation
 #' @export
 #' @examples
-#' report_correlation(x=mtcars[,1:3])
+#' report_correlation(x = mtcars[, 1:3])
 ```
 
 - `@title`: a few words, verb first, no period.
@@ -94,7 +92,7 @@ and plain:
 
 ## Examples in documentation
 - functions arguments are defined explicitly in examples and documentation
-`myfunction(argument_1="something",argument2="something_else")`
+`myfunction(argument_1 = "something", argument2 = "something_else")`
 not
 `myfunction("something","something_else")`
 
@@ -117,7 +115,7 @@ not
 ## Packages, apps and sites
 
 - I am the only author. Others are thanked in an `## Acknowledgments` section, the About tab of an
-  app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb","cph")` for code that
+  app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb", "cph")` for code that
   was adapted, never `aut`. They are not in the citation. Citing their papers in a references list
   is fine.
 - My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
