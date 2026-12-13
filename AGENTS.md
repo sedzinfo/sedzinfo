@@ -119,6 +119,8 @@ not
 
 ## Working with me
 
+- Never push. Don't run `git push` or anything else that sends commits to GitHub, even when a fix
+  takes effect only once it is pushed: tell me, and I push it myself.
 - Leave your changes uncommitted, and never push. I commit and push them myself, often while you
   are still working. Don't make branches or pull requests unless I ask.
 - Ask me before a step that is hard to undo or that others will see, such as renaming a repository
@@ -142,6 +144,12 @@ not
 - Shiny apps follow the golem layout of golemworldbank: `app_ui.R`, `app_server.R`, `run_app.R`,
   one `mod_*.R` per tab, `fct_*.R` for logic and plots, and `utils_helpers.R`. Each app stays
   independent and keeps its own copy of the functions it shares with other apps.
+- Shiny apps share one stylesheet, `sedzinfo.github.io/shiny/apps.css`, which each app loads with
+  `shared_css()`; it is not copied into the apps. Its first section names the colors of dark mode
+  (`--sedz-bg-dark`, `--sedz-text-dark`, `--sedz-accent-dark` and the others). The stylesheets of
+  the apps use these names, not new color codes, and a new color gets a name there first. In dark
+  mode, links and other colored text are yellow (`--sedz-accent-dark`) in every app, but colors
+  that tell the series of a chart apart stay as they are. Light mode keeps each app's own colors.
 - A package that marks its internal functions `@noRd` keeps doing so.
 - READMEs install with pak: `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")`
   for the release tarball and `pak::local_install()` in a clone. The tarball link has the version
