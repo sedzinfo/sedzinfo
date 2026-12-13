@@ -30,7 +30,7 @@
 | Hyperlink | Summary |
 |---|---|
 |📚 Libraries |  |
-| [rwf](https://sedzinfo.github.io/rwf/) | rwf Package Documentation |
+| [rwf](https://sedzinfo.github.io/rwf/) | Statistical Reporting and Visualization for Psychology in R |
 | [rsnp](https://sedzinfo.github.io/rsnp/) | Plot standard normal distribution |
 | [golemworldbank](https://sedzinfo.github.io/golemworldbank/) | World Bank Indicators Explorer |
 | [golemirt](https://sedzinfo.github.io/golemirt/) | Interactive Item Response Theory Models and Estimation |
