@@ -8,6 +8,5 @@
 
 ## AGENTS.md
 
-- **Line 45**: "exchept" is a typo for "except", and the note on `str_` with its open question
-  ("let me know if you think a nice verb name for this ,") sits inside the list of verbs, which
-  then goes on with `get_` on line 46.
+- **Line 45**: the note on `str_` with its open question ("let me know if you think a nice verb
+  name for this ,") sits inside the list of verbs, which then goes on with `get_` on line 46.

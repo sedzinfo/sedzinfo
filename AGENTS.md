@@ -42,7 +42,7 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 }
 ```
 
-- Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_` exchept `str_` which denotes a string manipulation. let me know if you think a nice verb name for this ,
+- Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_` except `str_` which denotes a string manipulation. let me know if you think a nice verb name for this ,
   `get_`. Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
   not `plot.something`.
   - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
