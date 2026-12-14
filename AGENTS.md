@@ -6,8 +6,8 @@ don't reformat it.
 
 ## R code
 
-- Format R code using `styler::tidyverse_style()`
-                      `styler::style_text(text = code, style = styler::tidyverse_style)`:
+- Format R code with `styler::tidyverse_style()`, for example
+  `styler::style_text(text = code, style = styler::tidyverse_style)`:
   - spaces around operators, and after commas;
   - in ggplot2, ` +` ends the line and the next layer is indented two spaces.
 - styler leaves these to you: `TRUE` and `FALSE` in full, not `T` and `F`, and an explicit
@@ -15,7 +15,7 @@ don't reformat it.
 
 ```r
 report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, file = NULL) {
-  Var1 <- Var2 <- value <- NULL
+  var1 <- var2 <- value <- NULL
   result <- psych::corr.test(x, y, method = method, alpha = alpha)
   if (length(result$n) == 1) {
     names(result$n) <- "n"
@@ -29,30 +29,37 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
     variable = names(x),
     mean = colMeans(x)
   )
-  plot <- ggplot(df, aes(x = Var1, y = Var2, fill = value)) +
-    geom_tile(color = "white") +
-    theme_bw(base_size = base_size)
-    result <- list(result = result, table = table, plot = plot)
+  df <- as.data.frame(as.table(result$r))
+  names(df) <- c("var1", "var2", "value")
+  plot <- ggplot2::ggplot(df, ggplot2::aes(x = var1, y = var2, fill = value)) +
+    ggplot2::geom_tile(color = "white") +
+    ggplot2::theme_bw(base_size = 10)
+  if (!is.null(file)) {
+    filename <- paste0(file, ".xlsx")
+    openxlsx::write.xlsx(result$r, file = filename, rowNames = TRUE)
+  }
+  result <- list(result = result, table = table, plot = plot)
   return(result)
 }
 ```
 
-- Function names start with a lowercase verb, snake_case: `compute_`, `plot_`, `report_`, `generate_` 
-   except `str_` which denotes a string manipulation , `get_`.
-   Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
+- Function names start with a lowercase verb, snake_case: `compute_`, `plot_`, `report_`,
+  `generate_`, `get_`. The exception is `str_`, which denotes a string manipulation (see below).
+  Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
   not `plot.something`.
-  - all function names and variables are lowercase
+  - All function names and variables are lowercase.
   - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
-    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as dataframes tables plots and xlsx files
-    usually if not always `report_` returns or should return a list of results and an excel file if not `file = NULL`
-    (`report_correlation()`), `generate_` new data, matrices or strings (`generate_data()`).
-    What the function works on comes after the verb.
+    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as data
+    frames, tables, plots and xlsx files (`report_correlation()`), `generate_` new data,
+    matrices or strings (`generate_data()`). What the function works on comes after the verb.
+  - A `report_` function should return a list of results and, when `file` is not `NULL`, write
+    an Excel file.
   - A family of related functions can share a prefix instead: `str_` for text helpers, as in
     stringr (`str_pad()`, `str_wrap()`), or `operation_` for set operations (`operation_and()`,
     `operation_or()`).
 - Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Column names
-  that ggplot2 uses are set to `NULL` at the top, as `Var1 <- Var2 <- value <- NULL` above.
-- Several results come back as a named list usuall named result.
+  that ggplot2 uses are set to `NULL` at the top, as `var1 <- var2 <- value <- NULL` above.
+- Several results come back as a named list, usually named `result`.
 - Sections of a file start with a banner of 90 `#`:
 
 ```r
@@ -61,29 +68,37 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 ##########################################################################################
 ```
 
-- Keep commented-out code and notes: cleanups don't delete them unless they are clearly useless. If you remove something, list it in `TODO.md` and let me
-  decide.
+- Keep commented-out code and notes: don't delete them without asking me. If some look useless,
+  list them in `TODO.md` and let me decide.
 
 ## Help pages (roxygen)
 
-Every function, internal ones too, has full roxygen: `@title`, `@description`, `@param` for each
-argument, `@return`, `@examples` that run, and `@export` or `@keywords internal`. Each line is short
-and plain:
+Every function has full roxygen: `@title`, `@description`, `@param` for each argument, `@return`,
+`@examples` that run, and `@export`.
 
-Try to export all functions so users can run the examples when they load the package.
-I prefer all functions to be exported as in rwf each function should contribute something and I usually try to avoid internal functions.
+Try to write functions that can be exported, and export them all: users should be able to run
+every documented function, and its examples, once they load the package. I prefer all functions
+to be exported as in rwf: each function should contribute something, and I usually try to avoid
+internal functions.
 
-If possible try to write down the formulas in mathematical notation used by the functions in roxygen documentation
-I think this can be done in `@details` (let me know if i am right) and in the vignettes. I think this is important for reproducibility and transparency of the methods used.  
+If possible, try to write down the formulas in mathematical notation used by the functions in the
+roxygen documentation. I think this can be done in `@details` (let me know if I am right) and in
+the vignettes. I think this is important for reproducibility and transparency of the methods used.
+
+Each roxygen line is short and plain:
 
 ```r
 #' @title Report correlation matrix
-#' @description Computes correlations with p values and confidence intervals, and writes them to an Excel file.
+#' @description Computes correlations with p values and confidence intervals, plots them, and writes them to an Excel file when \code{file} is given.
 #' @param x matrix or dataframe
+#' @param y a second matrix or dataframe with the same number of rows as x
 #' @param method "pearson", "spearman" or "kendall"
+#' @param alpha alpha level of confidence intervals
 #' @param file output filename, without extension
-#' @return list of the correlation tables
+#' @return list of the correlation results (\code{result}), the means (\code{table}) and the heat map (\code{plot})
 #' @importFrom psych corr.test
+#' @importFrom ggplot2 ggplot aes geom_tile theme_bw
+#' @importFrom openxlsx write.xlsx
 #' @keywords correlation
 #' @export
 #' @examples
@@ -107,10 +122,10 @@ I think this can be done in `@details` (let me know if i am right) and in the vi
   `## Usage`; `## Screenshots`; then the badges, the R-universe badge first.
 
 ## Examples in documentation
-- functions arguments are defined explicitly in examples and documentation
-`myfunction(argument_1 = "something", argument2 = "something_else")`
-not
-`myfunction("something","something_else")`
+
+- Function arguments are named explicitly in examples and documentation:
+  `myfunction(argument_1 = "something", argument_2 = "something_else")`, not
+  `myfunction("something", "something_else")`.
 
 ## Repositories
 
@@ -126,12 +141,12 @@ not
 
 - Never push. Don't run `git push` or anything else that sends commits to GitHub, even when a fix
   takes effect only once it is pushed: tell me, and I push it myself.
-- Leave your changes uncommitted.
+- Leave your changes uncommitted. Don't make branches or pull requests unless I ask.
 - Ask me before a step that is hard to undo or that others will see, such as renaming a repository
   or a released function, making a repository public or publishing a release.
-- Don't delete files, data or commented-out code, even when nothing seems to use them: some of it is
-  work I haven't published yet. A cleanup removes only code that has no effect. List the rest and
-  let me decide.
+- Don't delete files, data or commented-out code without asking me, even when nothing seems to use
+  them: some of it is work I haven't published yet. A cleanup removes only code that has no
+  effect. List the rest and let me decide.
 
 ## Packages, apps and sites
 
@@ -139,14 +154,16 @@ not
   app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb", "cph")` for code that
   was adapted, never `aut`. They are not in the citation. Citing their papers in a references list
   is the right thing to do.
-- Do not forget to mention data and code in the Acknowledgments and please check if we have the
-  licence to publish data or code of others. I publish under GPL3. For code and data using MIT please tell me what to do.
+- Do not forget to mention data and code in the Acknowledgments, and please check if we have the
+  license to publish data or code of others. I publish under GPL-3. Code and data under MIT can go
+  into a GPL-3 package: keep their MIT copyright notice and license text with them, for example in
+  `inst/COPYRIGHTS`, and credit their author as `c("ctb", "cph")`.
 - My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
   The CITATION.cff files stay as they are.
 - Don't add LinkedIn to my sites or their markup.
 - Sites and apps work on phones too.
 - Rename functions outright: keep the old name as a deprecated alias only if other people use the
-  package. At the time I think nobody uses my packages.
+  package. For now I think nobody uses my packages.
 - Shiny apps follow the golem layout of golemworldbank: `app_ui.R`, `app_server.R`, `run_app.R`,
   one `mod_*.R` per tab, `fct_*.R` for logic and plots, and `utils_helpers.R`. Each app stays
   independent and keeps its own copy of the functions it shares with other apps.
@@ -157,7 +174,6 @@ not
   name there first. In every app, links are dark orange in light mode (`--sedz-accent-light`) and
   yellow in dark mode (`--sedz-accent-dark`). In dark mode other colored text is yellow too, but
   colors that tell the series of a chart apart stay as they are. Buttons keep each app's own color.
-- A package that marks its internal functions `@noRd` keeps doing so.
 - READMEs install with pak: `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")`
   for the release tarball and `pak::local_install()` in a clone. The tarball link has the version
   in it, so a version bump updates the README in the same commit.

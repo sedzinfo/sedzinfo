@@ -1,28 +1,26 @@
 <!-- three cards of rghcard (https://github.com/sedzinfo/rghcard): contributions, statistics and
      visitors, in the mode of whoever views the profile: <picture> shows the
      -dark.svg card in dark mode and the -light.svg one otherwise. .github/workflows/rghcard.yml redraws
-     them every day, in both modes, and keeps the history in rghcard-data/ -->
+     them in images/ every day, in both modes, and keeps the history in rghcard-data/ -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-contributions-dark.svg"/>
-    <img src="rghcard-contributions-light.svg" alt="GitHub contributions of sedzinfo: contributions since joining GitHub and in the last 12 months, commits, current and longest streaks, contributions per month, and the languages by commits and by repositories" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="images/rghcard-contributions-dark.svg"/>
+    <img src="images/rghcard-contributions-light.svg" alt="GitHub contributions of sedzinfo: contributions since joining GitHub and in the last 12 months, commits, current and longest streaks, contributions per month, and the languages by commits and by repositories" width="100%"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-stats-dark.svg"/>
-    <img src="rghcard-stats-light.svg" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="images/rghcard-stats-dark.svg"/>
+    <img src="images/rghcard-stats-light.svg" alt="GitHub statistics of sedzinfo: public repositories, stars, page views and clones per day, release downloads, GitHub Actions runs and the most viewed repositories" width="100%"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="rghcard-visitors-dark.svg"/>
-    <img src="rghcard-visitors-light.svg" alt="GitHub visitors of sedzinfo: unique visitors, page views, unique cloners, referring sites and the repositories visited, the visitors per day, the referring sites and the most viewed pages" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="images/rghcard-visitors-dark.svg"/>
+    <img src="images/rghcard-visitors-light.svg" alt="GitHub visitors of sedzinfo: unique visitors, page views, unique cloners, referring sites and the repositories visited, the visitors per day, the referring sites and the most viewed pages" width="100%"/>
   </picture>
-</p>
-
 </p>
 
 ---
@@ -41,16 +39,16 @@
 | [golemeurostat](https://sedzinfo.github.io/golemeurostat/) | Eurostat Indicators Explorer |
 |📊 Shiny Web Apps |  |
 | [Big Five Personality Test](https://sedzinfo-golemcat.share.connect.posit.cloud/) | Adaptive Big Five test (IPIP-50, IRT scoring) with percentiles and a PDF report |
-| [WorldBank WDI](https://sedzinfo.shinyapps.io/golemworldbank/) | Interactive Financial Indicators Explorer for 100 + Countries since 1960 |
+| [WorldBank WDI](https://sedzinfo.shinyapps.io/golemworldbank/) | Interactive Financial Indicators Explorer for 100+ Countries since 1960 |
 | [Eurostat Indicators](https://sedzinfo.shinyapps.io/golemeurostat/) | Indicators of the EU, EFTA and candidate countries and the regions of Europe: comparisons, pyramids, maps |
 | [IRT ICC MLE EAP MAP Visualizations](https://sedzinfo-golemirt.share.connect.posit.cloud/) | Interactive educational visualization tool for IRT functions |
-| [Pimoroni Enviro](https://sedzinfo-golemenviro.share.connect.posit.cloud/) | Prometheus Plotly real time visualizations for Enviro and enviro plus sensors |
-| [Crypto Timeseries](https://sedzinfo-golemcrypto.share.connect.posit.cloud/) | Crypto real time exchange rate data visualizations |
+| [Pimoroni Enviro](https://sedzinfo-golemenviro.share.connect.posit.cloud/) | Prometheus Plotly real-time visualizations for Enviro and Enviro Plus sensors |
+| [Crypto Timeseries](https://sedzinfo-golemcrypto.share.connect.posit.cloud/) | Crypto real-time exchange rate data visualizations |
 | [Stock Market Indices](https://sedzinfo-golemstockindices.share.connect.posit.cloud/) | Major stock market indices of the US, Europe and Asia |
 |🖥️ Dashboards |  |
-| [Radiation (β, γ) and Gas Sensors Timeseries](https://sedzinfo.grafana.net/public-dashboards/3cb2f6f229204ffc970aee36f41bb3f6) | Grafana dashboards: Radiation and gas sensors data exporter |
-| [Enviro](https://sedzinfo.grafana.net/public-dashboards/ef4111089eb74c56ad96ce3b082cc55a) | Grafana dashboards: Pimoroni enviro data exporter |
-| [Enviro Plus](https://sedzinfo.grafana.net/public-dashboards/425b920caf1b48dfb15fc829d322e949) | Grafana dashboards: Pimoroni enviro plus data exporter |
+| [Radiation (β, γ) and Gas Sensors Timeseries](https://sedzinfo.grafana.net/public-dashboards/3cb2f6f229204ffc970aee36f41bb3f6) | Grafana dashboards: Radiation and gas sensor data exporter |
+| [Enviro](https://sedzinfo.grafana.net/public-dashboards/ef4111089eb74c56ad96ce3b082cc55a) | Grafana dashboards: Pimoroni Enviro data exporter |
+| [Enviro Plus](https://sedzinfo.grafana.net/public-dashboards/425b920caf1b48dfb15fc829d322e949) | Grafana dashboards: Pimoroni Enviro Plus data exporter |
 | [GitHub Repositories](https://sedzinfo.grafana.net/public-dashboards/3e21116073fe4075a6b28044a82eb2de) | Grafana dashboards: commits, commit activity and CI workflows of the public repositories |
 |👤 Social Profiles |  |
 | [500px (Photography)](https://500px.com/sedzinfo) | |

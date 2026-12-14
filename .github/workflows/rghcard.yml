@@ -1,7 +1,7 @@
 # Refreshes the GitHub statistics cards of this profile with the rghcard action
 # (https://github.com/sedzinfo/rghcard): collects the statistics of your repositories and your
-# contributions, draws the cards and commits them, with the history in rghcard-data/, to this
-# repository.
+# contributions, draws the cards and commits them to this repository: the cards in images/, the
+# history in rghcard-data/.
 # Needs the repository secret RGHCARD_TOKEN, a token of yours that can read the traffic of your
 # repositories (fine-grained, Administration: Read-only). Without it the cards show the public
 # statistics only. When the token expires or is revoked, the run fails and says so: put a new
@@ -32,3 +32,4 @@ jobs:
         with:
           token: ${{ secrets.RGHCARD_TOKEN }}
           cards: contributions stats visitors   # the cards the README shows
+          cards-dir: images                     # the folder of the cards
