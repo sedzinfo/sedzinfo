@@ -46,9 +46,9 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   `get_`. Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
   not `plot.something`.
   - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
-    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as tables
-    (`report_correlation()`), `generate_` new data, matrices or strings (`generate_data()`). What
-    the function works on comes after the verb, all lowercase.
+    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as tables plots and xlsx files
+    (`report_correlation()`), `generate_` new data, matrices or strings (`generate_data()`).
+    What the function works on comes after the verb, all lowercase.
   - A family of related functions can share a prefix instead: `str_` for text helpers, as in
     stringr (`str_pad()`, `str_wrap()`), or `operation_` for set operations (`operation_and()`,
     `operation_or()`).
@@ -70,6 +70,10 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 Every function, internal ones too, has full roxygen: `@title`, `@description`, `@param` for each
 argument, `@return`, `@examples` that run, and `@export` or `@keywords internal`. Each line is short
 and plain:
+
+I prefer all functions to be exported as in rwf each function should contribute something try to avoid internal functions.
+
+If possible try to write down the formulas used by the functions in roxygen documentation 
 
 ```r
 #' @title Report correlation matrix
@@ -121,8 +125,7 @@ not
 
 - Never push. Don't run `git push` or anything else that sends commits to GitHub, even when a fix
   takes effect only once it is pushed: tell me, and I push it myself.
-- Leave your changes uncommitted, and never push. I commit and push them myself, often while you
-  are still working. Don't make branches or pull requests unless I ask.
+- Leave your changes uncommitted, and never push. Don't make branches or pull requests unless I ask.
 - Ask me before a step that is hard to undo or that others will see, such as renaming a repository
   or a released function, making a repository public or publishing a release.
 - Don't delete files, data or commented-out code, even when nothing seems to use them: some of it is
@@ -135,6 +138,8 @@ not
   app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb", "cph")` for code that
   was adapted, never `aut`. They are not in the citation. Citing their papers in a references list
   is fine.
+- Do not forget to mention data and code in the Acknowledgments and please check if we have the
+  licence to publish data or code of others.
 - My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
   The CITATION.cff files stay as they are.
 - Don't add LinkedIn to my sites or their markup.
@@ -173,6 +178,7 @@ not
 - pwf is the Python port of rwf, and rwf is the original. Use rwf's names exactly: functions,
   arguments and output columns. When the results differ, R is right.
 - Fixing a misspelled name in rwf means fixing it in pwf too.
+- Fixing something in rwf means fixing it in pwf too.
 
 ## shell_scripts
 
