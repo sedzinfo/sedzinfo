@@ -1,21 +1,15 @@
 # My writing style
 
-How I write code and text in my repositories: R packages, Shiny apps and Quarto sites. Follow it in
+How I write code and documentation in my repositories: R packages, Shiny apps and Quarto sites. Follow it in
 everything new you write. Leave existing code and text that you aren't asked to change as it is:
 don't reformat it.
 
 ## R code
 
-- Format R code as `styler::tidyverse_style()` does (since 2026-12-12):
-  - spaces around `<-`, `=`, `==` and the other operators, and after commas;
-  - `if (`, `for (`, a space before `{`, and `} else {`;
-  - double quotes and two spaces of indentation;
-  - a call that doesn't fit on one line puts each argument on a line of its own, indented two
-    spaces, and `)` on its own line;
+- Format R code using `styler::tidyverse_style()`
+                      `styler::style_text(text = code, style = styler::tidyverse_style)`:
+  - spaces around operators, and after commas;
   - in ggplot2, ` +` ends the line and the next layer is indented two spaces.
-- Style only the code you write or change, for example with
-  `styler::style_text(text = code, style = styler::tidyverse_style)`. Don't run styler over whole
-  files or packages unless I ask: that reformats code I didn't ask you to change.
 - styler leaves these to you: `TRUE` and `FALSE` in full, not `T` and `F`, and an explicit
   `return()` at the end of a function.
 
@@ -38,23 +32,27 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   plot <- ggplot(df, aes(x = Var1, y = Var2, fill = value)) +
     geom_tile(color = "white") +
     theme_bw(base_size = base_size)
-  return(list(result = result, table = table, plot = plot))
+    result <- list(result = result, table = table, plot = plot)
+  return(result)
 }
 ```
 
-- Function names start with a verb, in snake_case: `compute_`, `plot_`, `report_`, `generate_` except `str_` which denotes a string manipulation. let me know if you think a nice verb name for this ,
-  `get_`. Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
+- Function names start with a lowercase verb, snake_case: `compute_`, `plot_`, `report_`, `generate_` 
+   except `str_` which denotes a string manipulation , `get_`.
+   Charts are `plot_`, not `draw_`. Words are joined with `_`, never `.`: `plot_something`,
   not `plot.something`.
+  - all function names and variables are lowercase
   - As in rwf, the verb says what you get back: `compute_` numbers or tables (`compute_cohens_d()`),
-    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as tables plots and xlsx files
+    `plot_` a chart or picture (`plot_boxplot()`), `report_` an analysis written out as dataframes tables plots and xlsx files
+    usually if not always `report_` returns or should return a list of results and an excel file if not `file = NULL`
     (`report_correlation()`), `generate_` new data, matrices or strings (`generate_data()`).
-    What the function works on comes after the verb, all lowercase.
+    What the function works on comes after the verb.
   - A family of related functions can share a prefix instead: `str_` for text helpers, as in
     stringr (`str_pad()`, `str_wrap()`), or `operation_` for set operations (`operation_and()`,
     `operation_or()`).
 - Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Column names
   that ggplot2 uses are set to `NULL` at the top, as `Var1 <- Var2 <- value <- NULL` above.
-- Several results come back as a named list.
+- Several results come back as a named list usuall named result.
 - Sections of a file start with a banner of 90 `#`:
 
 ```r
@@ -63,7 +61,8 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 ##########################################################################################
 ```
 
-- Keep commented-out code and notes: cleanups don't delete them.
+- Keep commented-out code and notes: cleanups don't delete them unless they are clearly useless. If you remove something, list it in `TODO.md` and let me
+  decide.
 
 ## Help pages (roxygen)
 
@@ -71,9 +70,11 @@ Every function, internal ones too, has full roxygen: `@title`, `@description`, `
 argument, `@return`, `@examples` that run, and `@export` or `@keywords internal`. Each line is short
 and plain:
 
-I prefer all functions to be exported as in rwf each function should contribute something try to avoid internal functions.
+Try to export all functions so users can run the examples when they load the package.
+I prefer all functions to be exported as in rwf each function should contribute something and I usually try to avoid internal functions.
 
-If possible try to write down the formulas used by the functions in roxygen documentation 
+If possible try to write down the formulas in mathematical notation used by the functions in roxygen documentation
+I think this can be done in `@details` (let me know if i am right) and in the vignettes. I think this is important for reproducibility and transparency of the methods used.  
 
 ```r
 #' @title Report correlation matrix
@@ -125,7 +126,7 @@ not
 
 - Never push. Don't run `git push` or anything else that sends commits to GitHub, even when a fix
   takes effect only once it is pushed: tell me, and I push it myself.
-- Leave your changes uncommitted, and never push. Don't make branches or pull requests unless I ask.
+- Leave your changes uncommitted.
 - Ask me before a step that is hard to undo or that others will see, such as renaming a repository
   or a released function, making a repository public or publishing a release.
 - Don't delete files, data or commented-out code, even when nothing seems to use them: some of it is
@@ -137,15 +138,15 @@ not
 - I am the only author. Others are thanked in an `## Acknowledgments` section, the About tab of an
   app or the help page. In DESCRIPTION they get the role `ctb`, or `c("ctb", "cph")` for code that
   was adapted, never `aut`. They are not in the citation. Citing their papers in a references list
-  is fine.
+  is the right thing to do.
 - Do not forget to mention data and code in the Acknowledgments and please check if we have the
-  licence to publish data or code of others.
+  licence to publish data or code of others. I publish under GPL3. For code and data using MIT please tell me what to do.
 - My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
   The CITATION.cff files stay as they are.
 - Don't add LinkedIn to my sites or their markup.
 - Sites and apps work on phones too.
 - Rename functions outright: keep the old name as a deprecated alias only if other people use the
-  package.
+  package. At the time I think nobody uses my packages.
 - Shiny apps follow the golem layout of golemworldbank: `app_ui.R`, `app_server.R`, `run_app.R`,
   one `mod_*.R` per tab, `fct_*.R` for logic and plots, and `utils_helpers.R`. Each app stays
   independent and keeps its own copy of the functions it shares with other apps.
