@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="GitHub contributions of sedzinfo" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title>GitHub contributions of sedzinfo</title>
-<desc>Contributions: 5.1K (since Jul 2017), Last 12 months: 3.5K (contributions), Commits: 2.5K (public repositories), Current streak: 81 days (since 25 Sep), Longest streak: 81 days (25 Sep – 14 Dec), 20 Jul 2017 – 14 Dec 2026.</desc>
+<desc>Contributions: 5.2K (since Jul 2017), Last 12 months: 3.5K (contributions), Commits: 2.5K (public repositories), Current streak: 81 days (since 25 Sep), Longest streak: 81 days (25 Sep – 14 Dec), 20 Jul 2017 – 15 Dec 2026.</desc>
 <rect x="0.5" y="0.5" width="899" height="489" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="24" y="46" font-size="20" fill="#e6edf3"><tspan font-weight="600">sedzinfo</tspan><tspan dx="7" fill="#9198a1">· GitHub contributions</tspan></text>
-<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">20 Jul 2017 – 14 Dec 2026</text>
+<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">20 Jul 2017 – 15 Dec 2026</text>
 <text x="24.0" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Contributions</text>
-<text x="24.0" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">5.1K</text>
+<text x="24.0" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">5.2K</text>
 <text x="24.0" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">since Jul 2017</text>
 <line x1="194.4" y1="76" x2="194.4" y2="146" stroke="#3d444d" stroke-width="1"/>
 <text x="210.4" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Last 12 months</text>
@@ -48,22 +48,22 @@
 <text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">Nov 2026</text>
 <text x="318.7" y="190.0" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Languages by commits</text>
 <text x="318.7" y="207.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">commits per repository language</text>
-<path d="M528.33,264.01 A54.00,54.00 0 1 1 475.77,301.98 L491.91,307.32 A37.00,37.00 0 1 0 528.33,281.01 Z" fill="#198CE7"><title>R: 1,794 commits (80.1%)</title></path>
-<path d="M476.39,300.08 A54.00,54.00 0 0 1 496.76,273.49 L506.12,287.68 A37.00,37.00 0 0 0 492.54,305.42 Z" fill="#3572A5"><title>Python: 238 commits (10.6%)</title></path>
-<path d="M498.42,272.39 A54.00,54.00 0 0 1 511.14,266.49 L515.94,282.80 A37.00,37.00 0 0 0 507.79,286.58 Z" fill="#89E051"><title>Shell: 106 commits (4.7%)</title></path>
-<path d="M513.06,265.92 A54.00,54.00 0 0 1 519.39,264.59 L521.58,281.45 A37.00,37.00 0 0 0 517.85,282.23 Z" fill="#F1E05A"><title>JavaScript: 56 commits (2.5%)</title></path>
-<path d="M521.38,264.33 A54.00,54.00 0 0 1 524.97,264.05 L525.40,281.05 A37.00,37.00 0 0 0 523.57,281.19 Z" fill="#3D6117"><title>TeX: 37 commits (1.7%)</title></path>
-<text x="527.3" y="319.0" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="middle">2.2K</text>
+<path d="M528.33,264.01 A54.00,54.00 0 1 1 475.44,303.07 L491.69,308.07 A37.00,37.00 0 1 0 528.33,281.01 Z" fill="#198CE7"><title>R: 1,808 commits (79.8%)</title></path>
+<path d="M476.03,301.16 A54.00,54.00 0 0 1 495.60,274.31 L505.33,288.25 A37.00,37.00 0 0 0 492.28,306.16 Z" fill="#3572A5"><title>Python: 239 commits (10.5%)</title></path>
+<path d="M497.23,273.17 A54.00,54.00 0 0 1 511.03,266.52 L515.86,282.82 A37.00,37.00 0 0 0 506.97,287.11 Z" fill="#89E051"><title>Shell: 116 commits (5.1%)</title></path>
+<path d="M512.94,265.95 A54.00,54.00 0 0 1 519.33,264.60 L521.54,281.46 A37.00,37.00 0 0 0 517.78,282.26 Z" fill="#F1E05A"><title>JavaScript: 57 commits (2.5%)</title></path>
+<path d="M521.31,264.34 A54.00,54.00 0 0 1 524.99,264.05 L525.41,281.05 A37.00,37.00 0 0 0 523.52,281.20 Z" fill="#3D6117"><title>TeX: 38 commits (1.7%)</title></path>
+<text x="527.3" y="319.0" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="middle">2.3K</text>
 <text x="527.3" y="333.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="middle">commits</text>
 <rect x="318.7" y="258.0" width="10" height="10" rx="2" fill="#198CE7"/>
 <text x="334.7" y="267.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">R</text>
-<text x="461.3" y="267.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">80.1%</text>
+<text x="461.3" y="267.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">79.8%</text>
 <rect x="318.7" y="280.0" width="10" height="10" rx="2" fill="#3572A5"/>
 <text x="334.7" y="289.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Python</text>
-<text x="461.3" y="289.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">10.6%</text>
+<text x="461.3" y="289.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">10.5%</text>
 <rect x="318.7" y="302.0" width="10" height="10" rx="2" fill="#89E051"/>
 <text x="334.7" y="311.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Shell</text>
-<text x="461.3" y="311.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">4.7%</text>
+<text x="461.3" y="311.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">5.1%</text>
 <rect x="318.7" y="324.0" width="10" height="10" rx="2" fill="#F1E05A"/>
 <text x="334.7" y="333.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">JavaScript</text>
 <text x="461.3" y="333.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">2.5%</text>
@@ -102,5 +102,5 @@
 <text x="629.3" y="377.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">TeX</text>
 <text x="756.0" y="377.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">5.6%</text>
 <text x="24.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">Contributions as the contribution graph of the GitHub profile counts them.</text>
-<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">rghcard · updated 14 Dec 2026</text>
+<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">rghcard · updated 15 Dec 2026</text>
 </svg>

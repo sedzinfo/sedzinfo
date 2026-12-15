@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="GitHub statistics of sedzinfo" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title>GitHub statistics of sedzinfo</title>
-<desc>Repositories: 20 (public), Stars: 2 (total), Page views: 227 (last 25 days), Clones: 8.5K (last 25 days), Release downloads: 8 (all time), Actions runs: 1.1K (last 25 days), 19 Nov – 13 Dec 2026.</desc>
+<desc>Repositories: 20 (public), Stars: 2 (total), Page views: 232 (last 25 days), Clones: 9.3K (last 25 days), Release downloads: 8 (all time), Actions runs: 1.1K (last 25 days), 19 Nov – 13 Dec 2026.</desc>
 <rect x="0.5" y="0.5" width="899" height="489" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="46" font-size="20" fill="#1f2328"><tspan font-weight="600">sedzinfo</tspan><tspan dx="7" fill="#59636e">· GitHub statistics</tspan></text>
 <text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">19 Nov – 13 Dec 2026</text>
@@ -13,11 +13,11 @@
 <text x="182.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">total</text>
 <line x1="308.0" y1="76" x2="308.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="324.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Page views</text>
-<text x="324.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">227</text>
+<text x="324.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">232</text>
 <text x="324.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">last 25 days</text>
 <line x1="450.0" y1="76" x2="450.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="466.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Clones</text>
-<text x="466.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">8.5K</text>
+<text x="466.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">9.3K</text>
 <text x="466.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">last 25 days</text>
 <line x1="592.0" y1="76" x2="592.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="608.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Release downloads</text>
@@ -61,6 +61,7 @@
 <path d="M228.95,420.00 V405.09 A3.89,3.89 0 0 1 232.84,401.20 H232.84 A3.89,3.89 0 0 1 236.73,405.09 V420.00 Z" fill="#257de0"><title>8 Dec 2026: 4 page views</title></path>
 <path d="M238.73,420.00 V414.49 A3.89,3.89 0 0 1 242.63,410.60 H242.63 A3.89,3.89 0 0 1 246.52,414.49 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 2 page views</title></path>
 <path d="M248.52,420.00 V419.19 A3.89,3.89 0 0 1 252.41,415.30 H252.41 A3.89,3.89 0 0 1 256.31,419.19 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 1 page view</title></path>
+<path d="M277.88,420.00 V400.39 A3.89,3.89 0 0 1 281.77,396.50 H281.77 A3.89,3.89 0 0 1 285.67,400.39 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 5 page views</title></path>
 <text x="54.0" y="230.7" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">39</text>
 <text x="42.0" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">19 Nov</text>
 <text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">13 Dec</text>
@@ -97,8 +98,8 @@
 <path d="M537.00,420.00 V414.26 A3.53,3.53 0 0 1 540.53,410.73 H540.53 A3.53,3.53 0 0 1 544.07,414.26 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 74 clones</title></path>
 <path d="M546.07,420.00 V404.23 A3.53,3.53 0 0 1 549.60,400.70 H549.60 A3.53,3.53 0 0 1 553.13,404.23 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 154 clones</title></path>
 <path d="M555.13,420.00 V400.47 A3.53,3.53 0 0 1 558.67,396.94 H558.67 A3.53,3.53 0 0 1 562.20,400.47 V420.00 Z" fill="#257de0"><title>11 Dec 2026: 184 clones</title></path>
-<path d="M564.20,420.00 V420.00 A2.26,2.26 0 0 1 566.46,417.74 H569.01 A2.26,2.26 0 0 1 571.27,420.00 V420.00 Z" fill="#257de0"><title>12 Dec 2026: 18 clones</title></path>
-<path d="M573.27,420.00 V417.52 A3.53,3.53 0 0 1 576.80,413.98 H576.80 A3.53,3.53 0 0 1 580.33,417.52 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 48 clones</title></path>
+<path d="M564.20,420.00 V393.20 A3.53,3.53 0 0 1 567.73,389.67 H567.73 A3.53,3.53 0 0 1 571.27,393.20 V420.00 Z" fill="#257de0"><title>12 Dec 2026: 242 clones</title></path>
+<path d="M573.27,420.00 V335.42 A3.53,3.53 0 0 1 576.80,331.89 H576.80 A3.53,3.53 0 0 1 580.33,335.42 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 703 clones</title></path>
 <text x="395.5" y="254.5" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">1.3K</text>
 <text x="354.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">19 Nov</text>
 <text x="581.3" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">13 Dec</text>
@@ -108,17 +109,17 @@
 <path d="M613.33,245.00 H850.80 A4.00,4.00 0 0 1 854.80,249.00 V251.00 A4.00,4.00 0 0 1 850.80,255.00 H613.33 Z" fill="#257de0"><title>vignettes: 56 page views</title></path>
 <text x="860.8" y="254.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">56</text>
 <text x="613.3" y="278.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">sedzinfo</text>
-<path d="M613.33,285.00 H768.87 A4.00,4.00 0 0 1 772.87,289.00 V291.00 A4.00,4.00 0 0 1 768.87,295.00 H613.33 Z" fill="#257de0"><title>sedzinfo: 37 page views</title></path>
-<text x="778.9" y="294.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">37</text>
+<path d="M613.33,285.00 H777.50 A4.00,4.00 0 0 1 781.50,289.00 V291.00 A4.00,4.00 0 0 1 777.50,295.00 H613.33 Z" fill="#257de0"><title>sedzinfo: 39 page views</title></path>
+<text x="787.5" y="294.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">39</text>
 <text x="613.3" y="318.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rghcard</text>
 <path d="M613.33,325.00 H721.44 A4.00,4.00 0 0 1 725.44,329.00 V331.00 A4.00,4.00 0 0 1 721.44,335.00 H613.33 Z" fill="#257de0"><title>rghcard: 26 page views</title></path>
 <text x="731.4" y="334.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">26</text>
 <text x="613.3" y="358.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rsnp</text>
-<path d="M613.33,365.00 H708.51 A4.00,4.00 0 0 1 712.51,369.00 V371.00 A4.00,4.00 0 0 1 708.51,375.00 H613.33 Z" fill="#257de0"><title>rsnp: 23 page views</title></path>
-<text x="718.5" y="374.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">23</text>
+<path d="M613.33,365.00 H712.82 A4.00,4.00 0 0 1 716.82,369.00 V371.00 A4.00,4.00 0 0 1 712.82,375.00 H613.33 Z" fill="#257de0"><title>rsnp: 24 page views</title></path>
+<text x="722.8" y="374.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">24</text>
 <text x="613.3" y="398.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rwf</text>
-<path d="M613.33,405.00 H695.57 A4.00,4.00 0 0 1 699.57,409.00 V411.00 A4.00,4.00 0 0 1 695.57,415.00 H613.33 Z" fill="#257de0"><title>rwf: 20 page views</title></path>
-<text x="705.6" y="414.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">20</text>
+<path d="M613.33,405.00 H699.88 A4.00,4.00 0 0 1 703.88,409.00 V411.00 A4.00,4.00 0 0 1 699.88,415.00 H613.33 Z" fill="#257de0"><title>rwf: 21 page views</title></path>
+<text x="709.9" y="414.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">21</text>
 <text x="24.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">Clones include automated ones: GitHub Actions runs, package builders, app deployments.</text>
-<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">rghcard · updated 14 Dec 2026</text>
+<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">rghcard · updated 15 Dec 2026</text>
 </svg>
