@@ -2,7 +2,8 @@
 
 How I write code and documentation in my repositories: R packages, Shiny apps and Quarto sites.
 Follow it in everything new you write, and in every existing function you change: the whole
-function then follows it. Leave the rest of the existing code and text as it is: don't reformat it.
+function then follows it, except its name: a rename needs my OK. Leave the rest of the existing
+code and text as it is: don't reformat it.
 
 ## First rule
 
@@ -20,10 +21,11 @@ function then follows it. Leave the rest of the existing code and text as it is:
   notes, comments or commented-out code, even when nothing seems to use them. Some of it is work I
   haven't published yet. Changing lines for a change I asked for is not deleting. List what looks
   useless in `TODO.md` and let me decide.
-- Every repository has a `TODO.md` at its root; if one is missing, make it. When you work in a
-  repository, read it when you start and write in it the problems you find, even ones you don't
-  fix. It lists only what remains to be done: when you fix a problem, take it out, and if part of
-  it is left, write that part. Keep it up to date before you finish.
+- Every repository has a `TODO.md` at its root; if one is missing, make it, and in an R package
+  list it in `.Rbuildignore` too. When you work in a repository, read it when you start and write
+  in it the problems you find, even ones you don't fix. It lists only what remains to be done: when
+  you fix a problem, take it out without asking, and if part of it is left, write that part.
+  Keep it up to date before you finish.
 - Every repository has a `.gitignore`, even if nothing in it needs ignoring, and it lists `.RData`
   and `.Rhistory`, so R session files are never committed. A new repository gets both lines too.
   When a `.gitignore` is missing, or lacks one of these lines, add it without asking.
@@ -35,8 +37,11 @@ function then follows it. Leave the rest of the existing code and text as it is:
   after commas; in ggplot2, ` +` ends the line and the next layer is indented two spaces. styler
   leaves two things to you: `TRUE` and `FALSE` in full, not `T` and `F`, and an explicit
   `return()` at the end of a function.
-- Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Column names
-  that ggplot2 uses are set to `NULL` at the top, as `var1 <- var2 <- value <- NULL` below.
+- Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Golem apps
+  import shiny whole (`@import shiny`), so their functions may call shiny with or without
+  `shiny::`, but their examples write `shiny::`: loading an app's package doesn't attach shiny, and
+  users should be able to run the examples once they load it. Column names that ggplot2 uses are
+  set to `NULL` at the top, as `var1 <- var2 <- value <- NULL` below.
 - Several results come back as a named list, usually named `result`.
 - Function arguments are named explicitly in examples and documentation:
   `myfunction(argument_1 = "something", argument_2 = "something_else")`, not
@@ -66,44 +71,45 @@ An example, with its help page:
 #' report_correlation(x = mtcars[, 1:3])
 report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, file = NULL) {
   var1 <- var2 <- value <- NULL
+  for (i in seq_len(ncol(x))) {
+    x[, i] <- as.numeric(x[, i])
+  }
   result <- psych::corr.test(x, y, method = method, alpha = alpha)
   if (length(result$n) == 1) {
     names(result$n) <- "n"
   } else {
     result$n <- data.frame(result$n)
   }
-  for (i in seq_len(ncol(x))) {
-    x[, i] <- as.numeric(x[, i])
-  }
-  table <- data.frame(
-    variable = names(x),
+  means <- data.frame(
+    variable = colnames(x),
     mean = colMeans(x)
   )
-  df <- as.data.frame(as.table(result$r))
-  names(df) <- c("var1", "var2", "value")
-  plot <- ggplot2::ggplot(df, ggplot2::aes(x = var1, y = var2, fill = value)) +
+  correlations <- as.data.frame(as.table(result$r))
+  names(correlations) <- c("var1", "var2", "value")
+  heat_map <- ggplot2::ggplot(correlations, ggplot2::aes(x = var1, y = var2, fill = value)) +
     ggplot2::geom_tile(color = "white") +
     ggplot2::theme_bw(base_size = 10)
   if (!is.null(file)) {
     filename <- paste0(file, ".xlsx")
     openxlsx::write.xlsx(result$r, file = filename, rowNames = TRUE)
   }
-  result <- list(result = result, table = table, plot = plot)
+  result <- list(result = result, table = means, plot = heat_map)
   return(result)
 }
 ```
 
 ### Names
 
-- Function names start with a lowercase verb, snake_case: `compute_`, `plot_`, `report_`,
-  `generate_`, `get_`. Words are joined with `_`, never `.` (`plot_something`, not
+- Function names start with a lowercase verb, snake_case, such as `compute_`, `plot_`, `report_`,
+  `generate_` or `get_`. Words are joined with `_`, never `.` (`plot_something`, not
   `plot.something`). All function names and variables are lowercase.
 - As in rwf, the verb says what you get back, and what the function works on comes after the verb:
   `compute_` numbers or tables (`compute_cohens_d()`), `plot_` a chart or picture
   (`plot_boxplot()`; charts are `plot_`, not `draw_`), `report_` an analysis written out as data
   frames, tables, plots and xlsx files (`report_correlation()`), `generate_` new data, matrices or
-  strings (`generate_data()`). A `report_` function should return a list of results and, when
-  `file` is not `NULL`, write an Excel file.
+  strings (`generate_data()`), `get_` data from elsewhere, such as an API, a website or a file
+  (`get_indicator()`). A `report_` function should return a list of results and, when `file` is not
+  `NULL`, write an Excel file.
 - The exceptions:
   - a family of related functions can share a prefix instead: `str_` for text helpers that
     manipulate strings, as in stringr (`str_pad()`, `str_wrap()`), and `operation_` for set
@@ -118,28 +124,29 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 
 - Export every function that is useful on its own; helpers that only serve another function stay
   internal. But when possible, write functions that can be exported: as in rwf, each function
-  should contribute something, and users should be able to run every documented function, and its
-  examples, once they load the package.
+  should contribute something, and users should be able to run every function with a help page,
+  and its examples, once they load the package.
 - Every exported function has full roxygen, as in the example: `@title`, `@description`, `@param`
-  for each argument, `@return`, `@examples` that run, and `@export`. An internal helper gets the
-  same block, with `@noRd` in place of `@export`: its examples show a maintainer how to call it.
-  R CMD check doesn't run examples under `@noRd`, so update them by hand when the helper changes.
+  for each argument, `@return`, `@examples` that run, and `@export`. An example that starts an app
+  or opens a browser goes inside `if (interactive())`. An internal helper gets the same block, with
+  `@noRd` in place of `@export`: its examples show a maintainer how to call it. R CMD check doesn't
+  run examples under `@noRd`, so update them by hand when the helper changes.
 - Each roxygen line is short and plain. `@title`: a few words, verb first, no period.
   `@description`: one sentence that starts with a verb, such as "Computes" or "Generates".
   `@param` and `@return`: a lowercase phrase, no period.
 - Rd markup (`\code{}`, `\link{}`) or Markdown, as the `Roxygen:` line of DESCRIPTION says. rwf
   uses Rd markup (`markdown = FALSE`).
-- If possible, try to write down the formulas in mathematical notation used by the functions in
-  the roxygen documentation. I think this can be done in `@details` (let me know if I am right) and
-  in the vignettes. I think this is important for reproducibility and transparency of the methods
-  used.
+- If possible, write down the formulas the functions use in mathematical notation, in `@details`
+  of the roxygen documentation and in the vignettes: in roxygen, LaTeX inside `\eqn{}` within a
+  sentence and `\deqn{}` on a line of its own; in vignettes, `$...$` and `$$...$$`. I think this
+  is important for reproducibility and transparency of the methods used.
 
 ## READMEs, articles and NEWS
 
 - American spelling: color, standardized, modeling, analyze, center, behavior.
 - Short and plain: short sentences and everyday words. Say what a thing does and how to use it,
   without sales language. Write more only where a reader needs it, such as the steps of a setup.
-- The README of every package has the same layout: `# name`; a line of links (the live app, the
+- The README of every R package has the same layout: `# name`; a line of links (the live app, the
   Help pages); `## What it does`; `## Installation` in steps (1. Install R, 2. Install RStudio or
   Positron, 3. Install the package: from R-universe, GitHub, the release tarball or a clone);
   `## Usage`; `## Screenshots`; then, at the end, the badges in this order: R-universe, Stars,
@@ -147,7 +154,7 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   R-CMD-check.
 - READMEs install with pak: `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")`
   for the release tarball and `pak::local_install()` in a clone. The tarball link has the version
-  in it, so a version bump updates the README in the same commit.
+  in it, so a version bump updates the README in the same change.
 - rwf has two READMEs, `README.md` and `rwf/README.md`: keep them the same.
 
 ## Packages, apps and sites
@@ -163,8 +170,8 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 - My projects are not publications: don't suggest DOIs, Zenodo, JOSS or other publishing extras.
   The CITATION.cff files stay as they are.
 - Don't add LinkedIn to my sites or their markup. Sites and apps work on phones too.
-- Rename functions outright: keep the old name as a deprecated alias only if other people use the
-  package. For now I think nobody uses my packages.
+- Once I agree to rename a function, rename it outright: keep the old name as a deprecated alias
+  only if other people use the package. For now I think nobody uses my packages.
 
 ## Shiny apps
 
@@ -199,14 +206,21 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 
 - pwf is the Python port of rwf, and rwf is the original. Use rwf's names exactly: functions,
   arguments and output columns. When the results differ, R is right.
-- Every fix in rwf, a misspelled name included, goes into pwf too, in the same task, without asking
-  me.
+- Every fix in rwf goes into pwf too, in the same task, without asking me. That includes renames,
+  a misspelled name among them: once I agree to a rename in rwf, pwf follows it.
 
 ## shell_scripts
 
 - Each script comes as a bash `.sh` and a PowerShell `.ps1` with the same arguments, output and exit
   codes, so it runs on Linux and Windows. Copy the patterns of the existing pairs.
 - A `.ps1` file is plain ASCII and works in both Windows PowerShell 5.1 and PowerShell 7.
+- Every part of what a script prints starts with a banner: a line of 80 `#`, so that it fits a
+  terminal, and the part's title under it, such as a repository, a package, a machine or a step.
+  The last part is `Summary`. Never `===`, and no line under the title: the line shows where each
+  part starts, and nothing comes between the title and what it is about. `banner` in
+  `lib/helpers.sh` and `Write-Banner` in `lib/helpers.ps1` print it; a script sent to another
+  machine over ssh keeps its own copy of `banner`. The sections of an R file are different: a
+  line before and after their title (see R code).
 - Scripts that run once go in `setup/`, which is not on the PATH.
 - Each script gets a row in the README's table and a section of its own.
 

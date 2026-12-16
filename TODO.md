@@ -5,42 +5,40 @@ several repositories.
 
 ## AGENTS.md
 
-Line numbers as of 2026-12-15 (not committed yet).
+Line numbers as of 2026-12-16 (not committed yet).
 
-- **The formulas question** (lines 132-135): "let me know if I am right" asks every agent the same
-  question. The answer is yes: `@details` is the place, with LaTeX inside `\eqn{}` (in a
-  sentence) or `\deqn{}` (on a line of its own); vignettes use `$...$` and `$$...$$`. rwf already
-  does this (117 lines of formulas in 38 `@details` sections). The answer could replace the
-  question, as it did for MIT.
 - **Line length**: no rule since the style changed to tidyverse, and styler does not break long
   lines. In the PDF manual of rexplainerdashboard about 78 characters of code fit on a line, and
   13 lines of code in its examples run past the margin. A rule such as "Lines of at most 80
   characters, so code fits the page of a PDF", with the rule dropped in commit 3658ed5 that puts
   each argument of a long call on a line of its own, would keep code inside the page. The first
-  line of the example's function (line 67, 91 characters) would then need breaking too, and so
-  would its `@description` and `@return` lines (53 and 59: 149 and 115 characters), although line
-  127 asks for short roxygen lines.
-- **Examples that can't run**: "`@examples` that run" can't hold for an example that starts an
-  app or shows a plotly figure, since R CMD check has no browser. rexplainerdashboard wraps those
-  in `if (interactive())`; a line in AGENTS.md would make that the rule everywhere.
-- **Renaming** (lines 17-18 and 166-167): "Ask me before ... renaming ... a released
-  function" and "Rename functions outright" can be read as renaming without asking. Suggested
-  wording: "Ask me before renaming a released function; once I agree, rename it outright".
-- **README layout against the READMEs** (lines 142-147 and 148-150): every README checked has a
+  line of the example's function (line 72, 91 characters) and its heat map (line 89, 93) would
+  then need breaking too, and so would its `@description` and `@return` lines (58 and 64: 149 and
+  115 characters), although line 134 asks for short roxygen lines. An 80-character rule would also
+  break the banner of line 51 (90 `#`), while the banners that shell_scripts print have 80 `#`
+  (lines 217-223). Existing code is far from either: in `rwf/working_functions` 15% of the lines
+  are over 80 characters and 8% over 90.
+- **README layout against the READMEs** (lines 149-154 and 155-157): every README checked has a
   `## Features` section, which the layout lacks; the layout has no place for `## Acknowledgments`,
-  which golemcat and golemirt put after `## Development` and before `## References`; and the
-  READMEs install from R-universe with `install.packages(..., repos = ...)`, while line 148 says
-  READMEs install with pak. Suggested: write the layout and the install lines as the READMEs have
-  them.
+  which line 162 asks for and golemcat and golemirt put after `## Development` and before
+  `## References`; and the READMEs install from R-universe with
+  `install.packages(..., repos = ...)`, while line 155 says READMEs install with pak. Suggested:
+  write the layout and the install lines as the READMEs have them.
 - **Scope** (line 3): it names R packages, Shiny apps and Quarto sites, but the file also has rules
   for shell_scripts (bash and PowerShell) and pwf (Python).
-- **The First rule and settled choices** (line 7): say whether the choices this file already makes
+- **The First rule and settled choices** (line 8): say whether the choices this file already makes
   (each app keeps its own copy of shared functions, renames without aliases) are settled, so that
   the First rule is for new requests only.
-- **Variable names in the example** (lines 78, 82 and 84): `table`, `df` and `plot` hide base R
-  functions of the same name, which the tidyverse style guide advises against. Line 38 asks for
-  `pkg::fun()` and `@importFrom`, which do the same job twice: with `pkg::`, listing the package
-  under Imports in DESCRIPTION is enough.
+- **`pkg::fun()` and `@importFrom`** (line 40): they do the same job twice: with `pkg::`, listing
+  the package under Imports in DESCRIPTION is enough.
+- **NEWS** (line 144): the heading says "READMEs, articles and NEWS", but no rule is about NEWS,
+  and the file never had one. Write one (for example: every version bump gets an entry in
+  `NEWS.md`) or take NEWS out of the heading.
+- **Front matter of the vignettes pages** (line 232): 27 pages have more than `title`,
+  `description` and `author`: `date` in 15 (the natural-disasters and Greek data pages among
+  them), `shift-heading-level-by` in 10, `toc-depth` in 7, `subtitle` in 2, `lightbox` in 2 and
+  `aliases` in 1. Either those pages lose the extra lines, or the rule allows keys that change how
+  a page renders, such as `toc-depth` and `lightbox`.
 
 ## This repository
 
@@ -57,3 +55,19 @@ Line numbers as of 2026-12-15 (not committed yet).
 - **Typos in the other READMEs**: only this README was checked (2026-12-14). The R package
   `spelling` (`spelling::spell_check_files()`) finds misspelled words; slips like "real time"
   for "real-time" need reading.
+- **Color codes in app stylesheets**: AGENTS.md says the apps' stylesheets use the color names of
+  `apps.css`, but golemenviro (`custom.css`: `#c9302c`, `#F8F8F8`; `dark_mode.css`: `#ff6b6b`,
+  `#888`) and golemirt (`dark_mode.css`: `#fff`, and `#6ea8fe` twice) write color codes.
+- **Examples against the rules of 2026-12-16**: AGENTS.md now asks examples to write `shiny::`,
+  but the exported module examples of golemmarkets call `reactive()` without it (`mod_about.R`,
+  `mod_drawdowns.R`, `mod_returns_calendar.R`, `mod_seasonality.R`, `mod_volatility.R`,
+  `utils_download.R`), and so do 24 example lines of golemcrypto and golemstockindices modules;
+  golemcat and golemworldbank wrap `run_app()` in `\dontrun{}` rather than `if (interactive())`.
+  Each follows the rules when it next changes.
+- **Mass renaming** (planned, 2026-12-16): rename every function that breaks the naming rules
+  (arguments too, if wanted), in every repository at once. Decide first how far the family
+  exception reaches (`excel_*`, `drawdown_*`, `garch_*`) and whether old names in comments and
+  notes change too. Then a table of old and new names for approval, applied by one script to rwf
+  (`working_functions` and tests), pwf, the apps' copies, READMEs, `_pkgdown.yml` and the
+  vignettes; then the tests, R CMD check, and `generate_package.R` for rwf. No package has S3
+  methods, so no rename breaks dispatch.
