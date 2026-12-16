@@ -221,6 +221,10 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   `lib/helpers.sh` and `Write-Banner` in `lib/helpers.ps1` print it; a script sent to another
   machine over ssh keeps its own copy of `banner`. The sections of an R file are different: a
   line before and after their title (see R code).
+- A script that works through several things, such as repositories, packages or machines, ends its
+  `Summary` with a table of how many succeeded, how many failed and for how many nothing was done.
+  What failed makes the exit code 1. `totals` in `lib/helpers.sh` and `Write-Totals` in
+  `lib/helpers.ps1` print the table. Scripts that only report what they find have none.
 - Scripts that run once go in `setup/`, which is not on the PATH.
 - Each script gets a row in the README's table and a section of its own.
 
