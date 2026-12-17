@@ -16,7 +16,7 @@ Line numbers as of 2026-12-17.
   then need breaking too, and so would its `@description` and `@return` lines (60 and 66: 149 and
   115 characters), although line 136 asks for short roxygen lines. An 80-character rule would also
   break the banner of line 53 (90 `#`), while the banners that shell_scripts print have 80 `#`
-  (lines 225-231). Existing code is far from either: in `rwf/working_functions` 15% of the lines
+  (lines 234-240). Existing code is far from either: in `rwf/working_functions` 15% of the lines
   are over 80 characters and 8% over 90.
 - **`pkg::fun()` and `@importFrom`** (line 42): they do the same job twice: with `pkg::`, listing
   the package under Imports in DESCRIPTION is enough. `@importFrom` can also hide a function of
@@ -25,11 +25,17 @@ Line numbers as of 2026-12-17.
 - **NEWS** (line 146): the heading says "READMEs, articles and NEWS", but no rule is about NEWS,
   and the file never had one. Write one (for example: every version bump gets an entry in
   `NEWS.md`) or take NEWS out of the heading.
-- **Front matter of the vignettes pages** (line 244): 27 pages have more than `title`,
+- **Front matter of the vignettes pages** (line 253): 27 pages have more than `title`,
   `description` and `author`: `date` in 15 (the natural-disasters and Greek data pages among
   them), `shift-heading-level-by` in 10, `toc-depth` in 7, `subtitle` in 2, `lightbox` in 2 and
   `aliases` in 1. Either those pages lose the extra lines, or the rule allows keys that change how
   a page renders, such as `toc-depth` and `lightbox`.
+- **The address on commits**: git still commits with an address that the address rule (line 174)
+  keeps out of files, and GitHub shows it on every commit of a public repository. The account's
+  noreply address in `git config --global user.email` on both PCs, with "Keep my email addresses
+  private" and "Block command line pushes that expose my email" ticked in GitHub's Settings →
+  Emails, would keep it off new commits; the first is off now (edits on github.com used the
+  address on 2026-12-13). Old commits keep it unless their history is rewritten.
 
 ## Across repositories
 
@@ -43,12 +49,11 @@ Line numbers as of 2026-12-17.
 - **Color codes in app stylesheets**: AGENTS.md says the apps' stylesheets use the color names of
   `apps.css`, but golemenviro (`custom.css`: `#c9302c`, `#F8F8F8`; `dark_mode.css`: `#ff6b6b`,
   `#888`) and golemirt (`dark_mode.css`: `#fff`, and `#6ea8fe` twice) write color codes.
-- **Examples against the rules of 2026-12-16**: AGENTS.md now asks examples to write `shiny::`,
-  but the exported module examples of golemmarkets call `reactive()` without it (`mod_about.R`,
-  `mod_drawdowns.R`, `mod_returns_calendar.R`, `mod_seasonality.R`, `mod_volatility.R`,
-  `utils_download.R`), and so do 24 example lines of golemcrypto and golemstockindices modules;
-  golemcat and golemworldbank wrap `run_app()` in `\dontrun{}` rather than `if (interactive())`.
-  Each follows the rules when it next changes.
+- **Examples against the rules of 2026-12-16**: AGENTS.md asks examples to write `shiny::`, but
+  11 example lines of golemstockindices, on 10 help pages (`csv_download` and the module
+  servers), call `reactive()` without it; golemworldbank wraps `run_app()` in `\dontrun{}` rather
+  than `if (interactive())`. golemmarkets, golemcrypto and golemcat follow the rules since
+  2026-12-17. Each of the others follows them when it next changes.
 - **READMEs against the layout of 2026-12-17** (AGENTS.md, lines 151-160), from the 13 package
   READMEs in `~/GitHub`:
   - Titles: the layout asks for `# name: what it is`, as golemcat, golemmarkets, rghcard and
@@ -65,9 +70,19 @@ Line numbers as of 2026-12-17.
   (arguments too, if wanted, such as `D` and `priorPar`, and output names such as `Pi`), in
   every repository at once. Decide first how far the family exception reaches (`excel_*`,
   `drawdown_*`, `garch_*`, `cat_*`) and whether old names in comments and notes change too.
-  Then a table of old and new names for approval, applied by one script to rwf
-  (`working_functions` and tests), pwf, the apps' copies, READMEs, `_pkgdown.yml` and the
-  vignettes; then the tests, R CMD check, and `generate_package.R` for rwf. No package has S3
-  methods, so no rename breaks dispatch. A dry run of all the rules on a copy of golemcat
-  (2026-12-17) renamed 13 functions and gave the same results, and its 89 tests and 24
-  examples passed.
+  The table for the 8 golem packages is `~/Desktop/golem_renames.xlsx` (2026-12-17): 190 names,
+  12 of them ticked (the agreed `compute_` renames) and 63 marked UNSURE, with the options in
+  Notes; nothing is renamed until I tick it. rwf and pwf need a table of their own. The ticked
+  names are then applied by one script to rwf (`working_functions` and tests), pwf, the apps'
+  copies, READMEs, `_pkgdown.yml` and the vignettes; then the tests, R CMD check, and
+  `generate_package.R` for rwf. No package has S3 methods, so no rename breaks dispatch. A dry
+  run of all the rules on a copy of golemcat (2026-12-17) renamed 13 functions and gave the same
+  results, and its 89 tests and 24 examples passed.
+- **Addresses against the rule of 2026-12-17** (AGENTS.md, lines 174-182), checked in the 23
+  repositories of my own in `~/GitHub` and in rexplainerdashboard. Left to do:
+  - rexplainerdashboard (on GitHub only): its DESCRIPTION gives the Evalion address, and its
+    `TODO.md` and `docs/TODO.md` write that address in a note. If it is my own repository, the
+    Hotmail address goes in and the note goes; if it is Evalion's, the rule names it next to
+    evalioncode and my360.
+  - The CV and golemmarkets: their own `TODO.md` lists the files that still give the old address
+    (the PDFs of release v2026.11; golemmarkets' `docs/` and `golemindices.pdf`).
