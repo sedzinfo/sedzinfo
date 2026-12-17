@@ -148,7 +148,8 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 - American spelling: color, standardized, modeling, analyze, center, behavior.
 - Short and plain: short sentences and everyday words. Say what a thing does and how to use it,
   without sales language. Write more only where a reader needs it, such as the steps of a setup.
-- The README of every R package has the same layout: `# name`; a line of links (the live app, the
+- The README of every R package has the same layout: `# name: what it is`, such as
+  `# golemcat: an adaptive Big Five personality test`; a line of links (the live app, the
   Help pages); `## What it does`; `## Features`, if there is more to tell; `## Installation` in
   steps (1. Install R, 2. Install RStudio or Positron, 3. Install the package: from R-universe
   (recommended), GitHub, the release tarball or a clone); `## Usage`; `## Screenshots`, if there
@@ -170,6 +171,10 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   app or the help page; in DESCRIPTION they get the role `ctb`, or `c("ctb", "cph")` for code that
   was adapted, never `aut`. They are not in the citation, but citing their papers in a references
   list is the right thing to do.
+- Wherever a file gives my email address, it is `dzacharatos@hotmail.com`: DESCRIPTION
+  (`Authors@R` and `Maintainer`), `pyproject.toml`, the CV, READMEs, apps and sites. No other
+  address of mine goes into a repository, not even in a note saying not to use it. My employer's
+  repositories keep the addresses they have.
 - Mention the data and code of others in the Acknowledgments too, and check that we have the
   license to publish them. I publish under GPL-3. Code and data under MIT can go into a GPL-3
   package: keep their MIT copyright notice and license text with them, for example in
