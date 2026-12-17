@@ -5,7 +5,7 @@ several repositories.
 
 ## AGENTS.md
 
-Line numbers as of 2026-12-16 (not committed yet).
+Line numbers as of 2026-12-17.
 
 - **Line length**: no rule since the style changed to tidyverse, and styler does not break long
   lines. In the PDF manual of rexplainerdashboard about 78 characters of code fit on a line, and
@@ -34,17 +34,11 @@ Line numbers as of 2026-12-16 (not committed yet).
 - **NEWS** (line 144): the heading says "READMEs, articles and NEWS", but no rule is about NEWS,
   and the file never had one. Write one (for example: every version bump gets an entry in
   `NEWS.md`) or take NEWS out of the heading.
-- **Front matter of the vignettes pages** (line 232): 27 pages have more than `title`,
+- **Front matter of the vignettes pages** (line 236): 27 pages have more than `title`,
   `description` and `author`: `date` in 15 (the natural-disasters and Greek data pages among
   them), `shift-heading-level-by` in 10, `toc-depth` in 7, `subtitle` in 2, `lightbox` in 2 and
   `aliases` in 1. Either those pages lose the extra lines, or the rule allows keys that change how
   a page renders, such as `toc-depth` and `lightbox`.
-
-## This repository
-
-- The cards moved to `images/` (2026-12-14, not committed yet). After you push, check that the
-  next daily run of `.github/workflows/rghcard.yml` writes the cards there and that the README
-  shows them.
 
 ## Across repositories
 
