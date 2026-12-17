@@ -1,14 +1,16 @@
 # My writing style
 
-How I write code and documentation in my repositories: R packages, Shiny apps and Quarto sites.
+How I write code and documentation in all my repositories.
 Follow it in everything new you write, and in every existing function you change: the whole
 function then follows it, except its name: a rename needs my OK. Leave the rest of the existing
-code and text as it is: don't reformat it.
+code and text as it is: don't reformat it. A section named after a language or a repository
+applies only there.
 
 ## First rule
 
 - If I ask for something that is bad practice, or that would make the code harder to maintain or
   less elegant, warn me before you do it: say what is wrong with it and what you would do instead.
+  Choices this file makes are settled: don't warn about them again.
 
 ## Working with me
 
@@ -147,14 +149,19 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 - Short and plain: short sentences and everyday words. Say what a thing does and how to use it,
   without sales language. Write more only where a reader needs it, such as the steps of a setup.
 - The README of every R package has the same layout: `# name`; a line of links (the live app, the
-  Help pages); `## What it does`; `## Installation` in steps (1. Install R, 2. Install RStudio or
-  Positron, 3. Install the package: from R-universe, GitHub, the release tarball or a clone);
-  `## Usage`; `## Screenshots`; then, at the end, the badges in this order: R-universe, Stars,
-  Watchers, Repo Size, Open Issues, Forks, Last Commit, Contributors, License, Workflow Status,
-  R-CMD-check.
-- READMEs install with pak: `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")`
-  for the release tarball and `pak::local_install()` in a clone. The tarball link has the version
-  in it, so a version bump updates the README in the same change.
+  Help pages); `## What it does`; `## Features`, if there is more to tell; `## Installation` in
+  steps (1. Install R, 2. Install RStudio or Positron, 3. Install the package: from R-universe
+  (recommended), GitHub, the release tarball or a clone); `## Usage`; `## Screenshots`, if there
+  is something to show; `## Development`, `## Acknowledgments` and `## References`, if it has
+  them; then, at the end, the badges in this order: R-universe, Stars, Watchers, Repo Size, Open
+  Issues, Forks, Last Commit, Contributors, License, Workflow Status, R-CMD-check. Sections of the
+  package's own go where a reader needs them: a setup step, such as an API key, before `## Usage`,
+  and its data after `## Screenshots`.
+- READMEs install from R-universe with `install.packages()`, with `repos` set to
+  `https://sedzinfo.r-universe.dev` and `https://cloud.r-project.org`, and otherwise with pak:
+  `pak::pak("sedzinfo/<repo>")` from GitHub, `pak::pak("url::<link>")` for the release tarball and
+  `pak::local_install()` in a clone. The tarball link has the version in it, so a version bump
+  updates the README in the same change.
 - rwf has two READMEs, `README.md` and `rwf/README.md`: keep them the same.
 
 ## Packages, apps and sites

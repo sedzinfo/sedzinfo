@@ -12,29 +12,18 @@ Line numbers as of 2026-12-17.
   13 lines of code in its examples run past the margin. A rule such as "Lines of at most 80
   characters, so code fits the page of a PDF", with the rule dropped in commit 3658ed5 that puts
   each argument of a long call on a line of its own, would keep code inside the page. The first
-  line of the example's function (line 72, 91 characters) and its heat map (line 89, 93) would
-  then need breaking too, and so would its `@description` and `@return` lines (58 and 64: 149 and
-  115 characters), although line 134 asks for short roxygen lines. An 80-character rule would also
-  break the banner of line 51 (90 `#`), while the banners that shell_scripts print have 80 `#`
-  (lines 217-223). Existing code is far from either: in `rwf/working_functions` 15% of the lines
+  line of the example's function (line 74, 91 characters) and its heat map (line 91, 93) would
+  then need breaking too, and so would its `@description` and `@return` lines (60 and 66: 149 and
+  115 characters), although line 136 asks for short roxygen lines. An 80-character rule would also
+  break the banner of line 53 (90 `#`), while the banners that shell_scripts print have 80 `#`
+  (lines 224-230). Existing code is far from either: in `rwf/working_functions` 15% of the lines
   are over 80 characters and 8% over 90.
-- **README layout against the READMEs** (lines 149-154 and 155-157): every README checked has a
-  `## Features` section, which the layout lacks; the layout has no place for `## Acknowledgments`,
-  which line 162 asks for and golemcat and golemirt put after `## Development` and before
-  `## References`; and the READMEs install from R-universe with
-  `install.packages(..., repos = ...)`, while line 155 says READMEs install with pak. Suggested:
-  write the layout and the install lines as the READMEs have them.
-- **Scope** (line 3): it names R packages, Shiny apps and Quarto sites, but the file also has rules
-  for shell_scripts (bash and PowerShell) and pwf (Python).
-- **The First rule and settled choices** (line 8): say whether the choices this file already makes
-  (each app keeps its own copy of shared functions, renames without aliases) are settled, so that
-  the First rule is for new requests only.
-- **`pkg::fun()` and `@importFrom`** (line 40): they do the same job twice: with `pkg::`, listing
+- **`pkg::fun()` and `@importFrom`** (line 42): they do the same job twice: with `pkg::`, listing
   the package under Imports in DESCRIPTION is enough.
-- **NEWS** (line 144): the heading says "READMEs, articles and NEWS", but no rule is about NEWS,
+- **NEWS** (line 146): the heading says "READMEs, articles and NEWS", but no rule is about NEWS,
   and the file never had one. Write one (for example: every version bump gets an entry in
   `NEWS.md`) or take NEWS out of the heading.
-- **Front matter of the vignettes pages** (line 236): 27 pages have more than `title`,
+- **Front matter of the vignettes pages** (line 243): 27 pages have more than `title`,
   `description` and `author`: `date` in 15 (the natural-disasters and Greek data pages among
   them), `shift-heading-level-by` in 10, `toc-depth` in 7, `subtitle` in 2, `lightbox` in 2 and
   `aliases` in 1. Either those pages lose the extra lines, or the rule allows keys that change how
@@ -58,6 +47,18 @@ Line numbers as of 2026-12-17.
   `utils_download.R`), and so do 24 example lines of golemcrypto and golemstockindices modules;
   golemcat and golemworldbank wrap `run_app()` in `\dontrun{}` rather than `if (interactive())`.
   Each follows the rules when it next changes.
+- **READMEs against the layout of 2026-12-17** (AGENTS.md, lines 151-159), from the 13 package
+  READMEs in `~/GitHub`:
+  - Titles: the layout asks for `# name`, but only rwf's README has just its name. golemcat,
+    golemmarkets, rghcard and rrlpm give the name and what it is
+    (`# golemcat: an adaptive Big Five personality test`); the other 8 give a title without the
+    name (`# Crypto Time Series Analyzer`). Choose one, then change the rule or the READMEs.
+  - golemenviro and golemeurostat call their features `## Tabs`; rrlpm has `## How it works` and
+    `## Example` where the layout has `## Features` and `## Usage`.
+  - `## Contributing` (golemcrypto, golemirt, golemstockindices) and `## License` (golemmarkets,
+    rrlpm) have no place in the layout.
+  - rrlpm has no R-CMD-check badge, because it has no R-CMD-check workflow, only
+    `build-tarball.yml`.
 - **Mass renaming** (planned, 2026-12-16): rename every function that breaks the naming rules
   (arguments too, if wanted), in every repository at once. Decide first how far the family
   exception reaches (`excel_*`, `drawdown_*`, `garch_*`) and whether old names in comments and
