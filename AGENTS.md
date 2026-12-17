@@ -110,8 +110,9 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   (`plot_boxplot()`; charts are `plot_`, not `draw_`), `report_` an analysis written out as data
   frames, tables, plots and xlsx files (`report_correlation()`), `generate_` new data, matrices or
   strings (`generate_data()`), `get_` data from elsewhere, such as an API, a website or a file
-  (`get_indicator()`). A `report_` function should return a list of results and, when `file` is not
-  `NULL`, write an Excel file.
+  (`get_indicator()`). Other verbs are fine when they say what you get back, such as `check_` for
+  a table of checks or `tidy_` for tidied data. A `report_` function should return a list of
+  results and, when `file` is not `NULL`, write an Excel file.
 - The exceptions:
   - a family of related functions can share a prefix instead: `str_` for text helpers that
     manipulate strings, as in stringr (`str_pad()`, `str_wrap()`), and `operation_` for set
