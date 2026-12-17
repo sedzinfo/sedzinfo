@@ -73,9 +73,6 @@ Line numbers as of 2026-12-17.
     rename breaks dispatch.
   - Names that were not on the sheet: the `TODO.md` of golemcrypto, golemmarkets and
     golemstockindices lists them, for you to decide.
-  - The pkgdown sites show the old names until each `generate_package.R` builds them again.
-    pkgdown leaves the pages of the old names in `docs/reference/`, and each package's `TODO.md`
-    lists them. `.github/indexnow.json` of sedzinfo.github.io follows by itself after the push.
   - The vignettes keep a copy of golemworldbank's `indicator_change()` under the old name (see
     the vignettes' `TODO.md`).
 - **Addresses against the rule of 2026-12-17** (AGENTS.md, lines 174-182), checked in the 23
@@ -85,4 +82,20 @@ Line numbers as of 2026-12-17.
     Hotmail address goes in and the note goes; if it is Evalion's, the rule names it next to
     evalioncode and my360.
   - The CV and golemmarkets: their own `TODO.md` lists the files that still give the old address
-    (the PDFs of release v2026.11; golemmarkets' `docs/` and `golemindices.pdf`).
+    (the PDFs of release v2026.11, and golemmarkets' `golemindices.pdf`).
+- **pkgdown builds**: each `generate_package.R` (golemmarkets' builds no site) and shell_scripts'
+  `r/r_pkgdown_all.sh` run `pkgdown::build_site()` alone. With pkgdown 2.2.1 that leaves two
+  problems:
+  - `TODO.md` goes on the site: pkgdown makes a page of every `.md` file at the root but README,
+    LICENSE, NEWS and `cran-comments.md` (`pkgdown:::package_mds()`), whatever `.Rbuildignore`
+    says, and has no setting to leave one out. So `TODO.md` becomes `docs/TODO.html` (and
+    `docs/TODO.md`), in `sitemap.xml` and the site's search. golemcat, golemcrypto,
+    golemstockindices and golemworldbank publish it. The rebuild of 2026-12-17 kept it off
+    golemenviro, golemeurostat, golemirt and golemmarkets, which did not have it before, but
+    their next build puts it on. Decide all or none; for none, the scripts would move `TODO.md`
+    aside while `build_site()` runs and put it back after. The `TODO.md` of golemstockindices
+    and golemworldbank have an item on it too.
+  - The pages of removed topics stay in `docs/reference/`, as they did after the renames until
+    the rebuild of 2026-12-17 deleted them. `pkgdown::clean_site()` before `build_site()` would
+    start `docs/` from nothing each time; it keeps only `CNAME` and `dev/`, so a file put in
+    `docs/` by hand would go too.
