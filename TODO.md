@@ -49,11 +49,6 @@ Line numbers as of 2026-12-17.
 - **Color codes in app stylesheets**: AGENTS.md says the apps' stylesheets use the color names of
   `apps.css`, but golemenviro (`custom.css`: `#c9302c`, `#F8F8F8`; `dark_mode.css`: `#ff6b6b`,
   `#888`) and golemirt (`dark_mode.css`: `#fff`, and `#6ea8fe` twice) write color codes.
-- **Examples against the rules of 2026-12-16**: AGENTS.md asks examples to write `shiny::`, but
-  11 example lines of golemstockindices, on 10 help pages (`csv_download` and the module
-  servers), call `reactive()` without it; golemworldbank wraps `run_app()` in `\dontrun{}` rather
-  than `if (interactive())`. golemmarkets, golemcrypto and golemcat follow the rules since
-  2026-12-17. Each of the others follows them when it next changes.
 - **READMEs against the layout of 2026-12-17** (AGENTS.md, lines 151-160), from the 13 package
   READMEs in `~/GitHub`:
   - Titles: the layout asks for `# name: what it is`, as golemcat, golemmarkets, rghcard and
@@ -66,18 +61,23 @@ Line numbers as of 2026-12-17.
     rrlpm) have no place in the layout.
   - rrlpm has no R-CMD-check badge, because it has no R-CMD-check workflow, only
     `build-tarball.yml`.
-- **Mass renaming** (planned, 2026-12-16): rename every function that breaks the naming rules
-  (arguments too, if wanted, such as `D` and `priorPar`, and output names such as `Pi`), in
-  every repository at once. Decide first how far the family exception reaches (`excel_*`,
-  `drawdown_*`, `garch_*`, `cat_*`) and whether old names in comments and notes change too.
-  The table for the 8 golem packages is `~/Desktop/golem_renames.xlsx` (2026-12-17): 190 names,
-  12 of them ticked (the agreed `compute_` renames) and 63 marked UNSURE, with the options in
-  Notes; nothing is renamed until I tick it. rwf and pwf need a table of their own. The ticked
-  names are then applied by one script to rwf (`working_functions` and tests), pwf, the apps'
-  copies, READMEs, `_pkgdown.yml` and the vignettes; then the tests, R CMD check, and
-  `generate_package.R` for rwf. No package has S3 methods, so no rename breaks dispatch. A dry
-  run of all the rules on a copy of golemcat (2026-12-17) renamed 13 functions and gave the same
-  results, and its 89 tests and 24 examples passed.
+- **Mass renaming** (planned 2026-12-16): done for the 8 golem packages on 2026-12-17, from
+  `~/Desktop/golem_renames.xlsx`. 139 of its 190 names changed (none in golemcat), outright and
+  without aliases. Comments and notes follow the new names, and old NEWS entries stay as
+  history. The `cat_` family stays; `drawdown_*` and `garch_*` became `compute_*`. Each
+  package's commit "Rename functions to follow the naming rules" lists its renames. Left to do:
+  - rwf and pwf need a table of their own: `excel_*` is the open family question there, and
+    arguments such as `D` and `priorPar` and output names such as `Pi` can join, if wanted. Then
+    one script for rwf (`working_functions` and tests), pwf and the vignettes' copies; then the
+    tests, R CMD check, and `generate_package.R` for rwf. No package has S3 methods, so no
+    rename breaks dispatch.
+  - Names that were not on the sheet: the `TODO.md` of golemcrypto, golemmarkets and
+    golemstockindices lists them, for you to decide.
+  - The pkgdown sites show the old names until each `generate_package.R` builds them again.
+    pkgdown leaves the pages of the old names in `docs/reference/`, and each package's `TODO.md`
+    lists them. `.github/indexnow.json` of sedzinfo.github.io follows by itself after the push.
+  - The vignettes keep a copy of golemworldbank's `indicator_change()` under the old name (see
+    the vignettes' `TODO.md`).
 - **Addresses against the rule of 2026-12-17** (AGENTS.md, lines 174-182), checked in the 23
   repositories of my own in `~/GitHub` and in rexplainerdashboard. Left to do:
   - rexplainerdashboard (on GitHub only): its DESCRIPTION gives the Evalion address, and its
