@@ -99,3 +99,10 @@ Line numbers as of 2026-12-17.
     the rebuild of 2026-12-17 deleted them. `pkgdown::clean_site()` before `build_site()` would
     start `docs/` from nothing each time; it keeps only `CNAME` and `dev/`, so a file put in
     `docs/` by hand would go too.
+- **Fonts of the Python games with Anaconda's Python** (found 2026-12-20): `python3` on this
+  machine is Anaconda's (3.10.9, Tk 8.6.12). Its Tk sees only 60 old X fonts, none of the
+  installed ones (Ubuntu, DejaVu Sans, Inter), so the games fall back to Helvetica and the arrow
+  keycaps of pgliquidsort, pgblockfall and pgpipeconnect show "®". The system Python
+  (`/usr/bin/python3`, Tk 8.6.14) sees all 720 fonts, picks Ubuntu, and the arrows show. Either
+  the READMEs say to start the games with the system Python on Linux, or the games draw the
+  arrows of the keycaps as lines on the canvas, so they show with any font.
