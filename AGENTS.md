@@ -25,9 +25,12 @@ applies only there.
   useless in `TODO.md` and let me decide.
 - Every repository has a `TODO.md` at its root; if one is missing, make it, and in an R package
   list it in `.Rbuildignore` too. When you work in a repository, read it when you start and write
-  in it the problems you find, even ones you don't fix. It lists only what remains to be done: when
-  you fix a problem, take it out without asking, and if part of it is left, write that part.
-  Keep it up to date before you finish.
+  in it the problems you find, even ones you don't fix. It lists only what remains to be done, so
+  everything done comes out of it, without asking: what you did, and what I or another session
+  did. When part of an item is done, write only the part that is left, not what was done. It keeps
+  no record of past work, such as what was fixed, checks that found nothing wrong, or a list of
+  changes with "Left:" at the end. Items that wait for a step, such as a rebuild, often stay
+  after it ran: check them when you start. Before you finish, check that it is up to date.
 - Every repository has a `.gitignore`, even if nothing in it needs ignoring, and it lists `.RData`
   and `.Rhistory`, so R session files are never committed. A new repository gets both lines too.
   When a `.gitignore` is missing, or lacks one of these lines, add it without asking.

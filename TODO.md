@@ -40,9 +40,8 @@ Line numbers as of 2026-12-17.
 ## Across repositories
 
 - **License fields**: AGENTS.md says GPL-3, and most packages give `License: GPL-3`, but rwf gives
-  `GPL (>= 3)` (GPL-3 or any later version), irtempirical `GPL (>= 2) + file LICENSE`, and
-  rexplainerdashboard `MIT + file LICENSE` (in its own TODO.md). Check why irtempirical differs
-  before changing it.
+  `GPL (>= 3)` (GPL-3 or any later version) and irtempirical `GPL (>= 2) + file LICENSE`. Check
+  why irtempirical differs before changing it.
 - **Typos in the other READMEs**: only this README was checked (2026-12-14). The R package
   `spelling` (`spelling::spell_check_files()`) finds misspelled words; slips like "real time"
   for "real-time" need reading.
