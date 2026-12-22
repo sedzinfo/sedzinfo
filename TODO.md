@@ -61,6 +61,12 @@ Line numbers as of 2026-12-17.
     rrlpm) have no place in the layout.
   - rrlpm has no R-CMD-check badge, because it has no R-CMD-check workflow, only
     `build-tarball.yml`.
+- **Install links that redirect** (found by `R CMD check --as-cran`, 2026-12-22): the install
+  steps of all 16 READMEs (the 14 R packages, rwf's second README and pwf) link
+  `https://git-scm.com/downloads`, which now redirects to the same address with a slash at the
+  end, and `https://posit.co/download/rstudio-desktop/`, which now redirects to Posit's
+  documentation (`https://docs.posit.co/ide/user/`, section "RStudio IDE OSS downloads"). The
+  check gives a NOTE for them; it does not fail the workflows.
 - **Mass renaming** (planned 2026-12-16): done for the 8 golem packages on 2026-12-17, from
   `~/Desktop/golem_renames.xlsx`. 139 of its 190 names changed (none in golemcat), outright and
   without aliases. Comments and notes follow the new names, and old NEWS entries stay as
@@ -89,10 +95,10 @@ Line numbers as of 2026-12-17.
   - `TODO.md` goes on the site: pkgdown makes a page of every `.md` file at the root but README,
     LICENSE, NEWS and `cran-comments.md` (`pkgdown:::package_mds()`), whatever `.Rbuildignore`
     says, and has no setting to leave one out. So `TODO.md` becomes `docs/TODO.html` (and
-    `docs/TODO.md`), in `sitemap.xml` and the site's search. golemcat, golemcrypto,
-    golemstockindices and golemworldbank publish it. The rebuild of 2026-12-17 kept it off
-    golemenviro, golemeurostat, golemirt and golemmarkets, which did not have it before, but
-    their next build puts it on. Decide all or none; for none, the scripts would move `TODO.md`
+    `docs/TODO.md`), in `sitemap.xml` and the site's search. On 2026-12-22 ten sites published
+    it: covid, golemcat, golemcrypto, golemenviro, golemeurostat, golemirt, golemstockindices,
+    golemworldbank, rghcard and rsnp. golemmarkets, rexplainerdashboard and rrlpm have it in
+    `docs/` but no live site. Decide all or none; for none, the scripts would move `TODO.md`
     aside while `build_site()` runs and put it back after. The `TODO.md` of golemstockindices
     and golemworldbank have an item on it too.
   - The pages of removed topics stay in `docs/reference/`, as they did after the renames until
