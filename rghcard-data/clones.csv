@@ -31,6 +31,7 @@
 "8-puzzle-problem-lisp","2026-12-18",7,6
 "8-puzzle-problem-lisp","2026-12-19",1,1
 "8-puzzle-problem-lisp","2026-12-20",0,0
+"8-puzzle-problem-lisp","2026-12-21",3,3
 "8-puzzle-problem-python","2026-11-19",1,1
 "8-puzzle-problem-python","2026-11-20",1,1
 "8-puzzle-problem-python","2026-11-21",0,0
@@ -63,6 +64,7 @@
 "8-puzzle-problem-python","2026-12-18",7,6
 "8-puzzle-problem-python","2026-12-19",1,1
 "8-puzzle-problem-python","2026-12-20",1,1
+"8-puzzle-problem-python","2026-12-21",3,3
 "covid","2026-11-19",4,2
 "covid","2026-11-20",49,24
 "covid","2026-11-21",11,4
@@ -128,6 +130,7 @@
 "cv","2026-12-18",33,20
 "cv","2026-12-19",3,2
 "cv","2026-12-20",10,4
+"cv","2026-12-21",2,2
 "golemcat","2026-11-19",17,4
 "golemcat","2026-11-20",22,7
 "golemcat","2026-11-21",75,31
@@ -160,6 +163,7 @@
 "golemcat","2026-12-18",14,11
 "golemcat","2026-12-19",1,1
 "golemcat","2026-12-20",9,5
+"golemcat","2026-12-21",7,6
 "golemcrypto","2026-11-19",27,4
 "golemcrypto","2026-11-20",28,8
 "golemcrypto","2026-11-21",234,40
@@ -192,6 +196,7 @@
 "golemcrypto","2026-12-18",14,9
 "golemcrypto","2026-12-19",5,2
 "golemcrypto","2026-12-20",12,5
+"golemcrypto","2026-12-21",7,6
 "golemenviro","2026-11-19",29,6
 "golemenviro","2026-11-20",22,7
 "golemenviro","2026-11-21",63,25
@@ -224,6 +229,7 @@
 "golemenviro","2026-12-18",29,14
 "golemenviro","2026-12-19",6,3
 "golemenviro","2026-12-20",15,5
+"golemenviro","2026-12-21",4,4
 "golemeurostat","2026-11-19",17,6
 "golemeurostat","2026-11-20",28,11
 "golemeurostat","2026-11-21",78,46
@@ -256,6 +262,7 @@
 "golemeurostat","2026-12-18",20,15
 "golemeurostat","2026-12-19",3,2
 "golemeurostat","2026-12-20",10,3
+"golemeurostat","2026-12-21",5,5
 "golemirt","2026-11-19",18,4
 "golemirt","2026-11-20",37,16
 "golemirt","2026-11-21",56,17
@@ -288,6 +295,7 @@
 "golemirt","2026-12-18",28,15
 "golemirt","2026-12-19",1,1
 "golemirt","2026-12-20",13,6
+"golemirt","2026-12-21",3,3
 "golemstockindices","2026-11-19",44,12
 "golemstockindices","2026-11-20",20,5
 "golemstockindices","2026-11-21",54,19
@@ -320,6 +328,7 @@
 "golemstockindices","2026-12-18",73,21
 "golemstockindices","2026-12-19",9,3
 "golemstockindices","2026-12-20",8,4
+"golemstockindices","2026-12-21",4,4
 "golemworldbank","2026-11-19",42,7
 "golemworldbank","2026-11-20",25,11
 "golemworldbank","2026-11-21",78,33
@@ -352,6 +361,7 @@
 "golemworldbank","2026-12-18",30,13
 "golemworldbank","2026-12-19",18,4
 "golemworldbank","2026-12-20",9,6
+"golemworldbank","2026-12-21",7,7
 "parrowuntangle","2026-12-05",0,0
 "parrowuntangle","2026-12-06",0,0
 "parrowuntangle","2026-12-07",0,0
@@ -496,6 +506,20 @@
 "pgpipeconnect","2026-12-18",0,0
 "pgpipeconnect","2026-12-19",0,0
 "pgpipeconnect","2026-12-20",40,22
+"pgpuzzles","2026-12-09",0,0
+"pgpuzzles","2026-12-10",0,0
+"pgpuzzles","2026-12-11",0,0
+"pgpuzzles","2026-12-12",0,0
+"pgpuzzles","2026-12-13",0,0
+"pgpuzzles","2026-12-14",0,0
+"pgpuzzles","2026-12-15",0,0
+"pgpuzzles","2026-12-16",0,0
+"pgpuzzles","2026-12-17",0,0
+"pgpuzzles","2026-12-18",0,0
+"pgpuzzles","2026-12-19",0,0
+"pgpuzzles","2026-12-20",0,0
+"pgpuzzles","2026-12-21",0,0
+"pgpuzzles","2026-12-22",67,42
 "pgslideout","2026-12-09",0,0
 "pgslideout","2026-12-10",0,0
 "pgslideout","2026-12-11",0,0
@@ -556,6 +580,21 @@
 "pwf","2026-12-18",19,14
 "pwf","2026-12-19",4,3
 "pwf","2026-12-20",0,0
+"pwf","2026-12-21",183,28
+"rexplainerdashboard","2026-12-08",0,0
+"rexplainerdashboard","2026-12-09",0,0
+"rexplainerdashboard","2026-12-10",0,0
+"rexplainerdashboard","2026-12-11",1,1
+"rexplainerdashboard","2026-12-12",1,1
+"rexplainerdashboard","2026-12-13",0,0
+"rexplainerdashboard","2026-12-14",0,0
+"rexplainerdashboard","2026-12-15",0,0
+"rexplainerdashboard","2026-12-16",0,0
+"rexplainerdashboard","2026-12-17",1,1
+"rexplainerdashboard","2026-12-18",0,0
+"rexplainerdashboard","2026-12-19",0,0
+"rexplainerdashboard","2026-12-20",0,0
+"rexplainerdashboard","2026-12-21",0,0
 "rghcard","2026-11-20",0,0
 "rghcard","2026-11-21",0,0
 "rghcard","2026-11-22",0,0
@@ -587,6 +626,7 @@
 "rghcard","2026-12-18",6,6
 "rghcard","2026-12-19",1,1
 "rghcard","2026-12-20",0,0
+"rghcard","2026-12-21",3,3
 "rsnp","2026-11-22",7,1
 "rsnp","2026-11-23",10,4
 "rsnp","2026-11-24",1,1
@@ -616,6 +656,7 @@
 "rsnp","2026-12-18",7,6
 "rsnp","2026-12-19",2,2
 "rsnp","2026-12-20",3,3
+"rsnp","2026-12-21",4,4
 "rwf","2026-11-18",6,3
 "rwf","2026-11-19",33,5
 "rwf","2026-11-20",27,10
@@ -649,6 +690,7 @@
 "rwf","2026-12-18",3,3
 "rwf","2026-12-19",2,2
 "rwf","2026-12-20",28,4
+"rwf","2026-12-21",84,20
 "sedzinfo","2026-11-19",49,20
 "sedzinfo","2026-11-20",11,6
 "sedzinfo","2026-11-21",23,13
@@ -681,6 +723,7 @@
 "sedzinfo","2026-12-18",72,32
 "sedzinfo","2026-12-19",16,11
 "sedzinfo","2026-12-20",11,7
+"sedzinfo","2026-12-21",25,14
 "sedzinfo.github.io","2026-11-19",4,1
 "sedzinfo.github.io","2026-11-20",29,15
 "sedzinfo.github.io","2026-11-21",19,11
@@ -713,6 +756,7 @@
 "sedzinfo.github.io","2026-12-18",19,11
 "sedzinfo.github.io","2026-12-19",7,5
 "sedzinfo.github.io","2026-12-20",5,3
+"sedzinfo.github.io","2026-12-21",16,10
 "sedzinfo.r-universe.dev","2026-11-19",13,6
 "sedzinfo.r-universe.dev","2026-11-20",8,7
 "sedzinfo.r-universe.dev","2026-11-21",6,3
@@ -745,6 +789,7 @@
 "sedzinfo.r-universe.dev","2026-12-18",18,2
 "sedzinfo.r-universe.dev","2026-12-19",23,4
 "sedzinfo.r-universe.dev","2026-12-20",18,2
+"sedzinfo.r-universe.dev","2026-12-21",18,4
 "shell_scripts","2026-11-19",1,1
 "shell_scripts","2026-11-20",16,9
 "shell_scripts","2026-11-21",2,2
@@ -777,6 +822,7 @@
 "shell_scripts","2026-12-18",228,80
 "shell_scripts","2026-12-19",159,51
 "shell_scripts","2026-12-20",103,39
+"shell_scripts","2026-12-21",88,35
 "snp","2026-11-19",18,6
 "snp","2026-11-20",33,12
 "snp","2026-11-21",61,28
@@ -825,3 +871,4 @@
 "vignettes","2026-12-18",37,21
 "vignettes","2026-12-19",1,1
 "vignettes","2026-12-20",7,3
+"vignettes","2026-12-21",3,3
