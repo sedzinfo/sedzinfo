@@ -53,8 +53,12 @@ applies only there.
   `myfunction("something", "something_else")`. Inside functions, name the arguments when you call
   our own functions, such as rwf's: it helps me debug. Calls to base R and other packages needn't
   be named there.
-- Sections of a file start with a banner: a line of 90 `#`, the title as in `# CORRELATION MATRIX`,
-  and another line of 90 `#`.
+- Sections of a file start with a banner: a line of 90 `#`, the title in capital letters as in
+  `# CORRELATION MATRIX`, and another line of 90 `#`.
+- Each function starts with the same banner, with its `@title` in capital letters as the title,
+  such as `# REPORT CORRELATION MATRIX` for the example below: it helps me read the file. It comes
+  right after the `}` of the function before, with no blank line, and the roxygen block starts on
+  the line after it.
 
 An example, with its help page:
 
