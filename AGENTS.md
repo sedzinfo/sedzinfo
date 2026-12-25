@@ -258,6 +258,11 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 - Plots fill the text width: `quarto/_shared/_figures.yml` makes them 7 in wide. In a chunk, change
   only `fig.height`. Hand-made ggplots use `base_size` 10 or more, text size 8 or more and
   `geom_text` size 2.8 or more.
-- The front matter of a page has only `title`, `description` and `author`.
+- The front matter of a page has only `title`, `description` and `author`. The one exception is
+  `toc-depth: 4` on the six `cat_irt_eap/eap_*.Rmd` pages: it keeps their `####` headings in the
+  table of contents.
+- A page may list where its data come from under a heading of its own, such as `## Sources` or
+  `## Data source`, instead of the Acknowledgments. A heading that thanks others is
+  `Acknowledgments`, plural.
 - A page sources `code_rwf.R` only when it calls rwf functions.
 - Render the sites locally with `render.R` before I push, so CI doesn't have to run pages again.
