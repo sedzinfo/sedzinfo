@@ -24,21 +24,17 @@ Line numbers as of 2026-12-26.
 
 ## Across repositories
 
-- **Long example lines**: AGENTS.md limits the lines of `@examples` to 80 characters (lines 40-45),
-  but 655 of them in 13 packages are longer (2026-12-26). On 250 help pages, 295 lines run past
-  the margin of the PDF manual, where about 88 characters of code fit: rexplainerdashboard 116,
-  rwf 50, golemstockindices 35, golemmarkets 25, rghcard 17, golemcrypto 16, golemirt 9,
-  golemenviro and golemworldbank 6 each, golemcat 5, rrlpm 4, golemeurostat and rsnp 3 each.
-  Decide whether to break them now, or each one when its function changes.
+- **Long example lines of internal helpers**: AGENTS.md limits the lines of `@examples` to 80
+  characters (lines 40-45). In functions with `@noRd`, 38 lines are longer (2026-12-26):
+  golemeurostat 13, golemmarkets 8, golemstockindices 5, golemirt 4, golemcat, golemcrypto,
+  golemenviro and golemworldbank 2 each. They are in no help page or PDF manual. Decide whether
+  to break them now, or each one when its function changes.
 - **License fields**: AGENTS.md says GPL-3, and most packages give `License: GPL-3`, but rwf gives
   `GPL (>= 3)` (GPL-3 or any later version) and irtempirical `GPL (>= 2) + file LICENSE`. Check
   why irtempirical differs before changing it.
 - **Typos in the other READMEs**: only this README was checked (2026-12-14). The R package
   `spelling` (`spelling::spell_check_files()`) finds misspelled words; slips like "real time"
   for "real-time" need reading.
-- **Color codes in app stylesheets**: AGENTS.md says the apps' stylesheets use the color names of
-  `apps.css`, but golemenviro (`custom.css`: `#c9302c`, `#F8F8F8`; `dark_mode.css`: `#ff6b6b`,
-  `#888`) and golemirt (`dark_mode.css`: `#fff`, and `#6ea8fe` twice) write color codes.
 - **READMEs against the layout of 2026-12-17** (AGENTS.md, lines 160-169), from the 13 package
   READMEs in `~/GitHub`:
   - Titles: the layout asks for `# name: what it is`, as golemcat, golemmarkets, rghcard and
