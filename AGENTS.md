@@ -40,8 +40,9 @@ applies only there.
 - Format R code with `styler::tidyverse_style()`, for example
   `styler::style_text(text = code, style = styler::tidyverse_style)`: spaces around operators and
   after commas; in ggplot2, ` +` ends the line and the next layer is indented two spaces. styler
-  leaves two things to you: `TRUE` and `FALSE` in full, not `T` and `F`, and an explicit
-  `return()` at the end of a function.
+  leaves three things to you: `TRUE` and `FALSE` in full, not `T` and `F`; an explicit `return()`
+  at the end of a function; and breaking the lines of `@examples` that are over 80 characters, so
+  that they stay inside the page of the PDF manual.
 - Functions of other packages are called as `pkg::fun()` and listed in `@importFrom`. Golem apps
   import shiny whole (`@import shiny`), so their functions may call shiny with or without
   `shiny::`, but their examples write `shiny::`: loading an app's package doesn't attach shiny, and
@@ -151,7 +152,7 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   sentence and `\deqn{}` on a line of its own; in vignettes, `$...$` and `$$...$$`. I think this
   is important for reproducibility and transparency of the methods used.
 
-## READMEs, articles and NEWS
+## READMEs and articles
 
 - American spelling: color, standardized, modeling, analyze, center, behavior.
 - Short and plain: short sentences and everyday words. Say what a thing does and how to use it,
