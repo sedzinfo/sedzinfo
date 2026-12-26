@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="GitHub statistics of sedzinfo" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title>GitHub statistics of sedzinfo</title>
-<desc>Repositories: 22 (public), Stars: 2 (total), Page views: 232 (last 30 days), Clones: 11.3K (last 30 days), Release downloads: 15 (all time), Actions runs: 1.1K (last 30 days), 23 Nov – 22 Dec 2026.</desc>
+<desc>Repositories: 22 (public), Stars: 2 (total), Page views: 238 (last 30 days), Clones: 10.2K (last 30 days), Release downloads: 15 (all time), Actions runs: 1.1K (last 30 days), 25 Nov – 24 Dec 2026.</desc>
 <rect x="0.5" y="0.5" width="899" height="489" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="46" font-size="20" fill="#1f2328"><tspan font-weight="600">sedzinfo</tspan><tspan dx="7" fill="#59636e">· GitHub statistics</tspan></text>
-<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">23 Nov – 22 Dec 2026</text>
+<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">25 Nov – 24 Dec 2026</text>
 <text x="24.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Repositories</text>
 <text x="24.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">22</text>
 <text x="24.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">public</text>
@@ -13,11 +13,11 @@
 <text x="182.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">total</text>
 <line x1="308.0" y1="76" x2="308.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="324.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Page views</text>
-<text x="324.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">232</text>
+<text x="324.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">238</text>
 <text x="324.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">last 30 days</text>
 <line x1="450.0" y1="76" x2="450.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="466.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Clones</text>
-<text x="466.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">11.3K</text>
+<text x="466.0" y="124.0" font-size="26" font-weight="600" fill="#1f2328" text-anchor="start">10.2K</text>
 <text x="466.0" y="143.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">last 30 days</text>
 <line x1="592.0" y1="76" x2="592.0" y2="146" stroke="#d1d9e0" stroke-width="1"/>
 <text x="608.0" y="92.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Release downloads</text>
@@ -39,38 +39,38 @@
 <text x="36.0" y="282.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">30</text>
 <line x1="42.0" y1="232.0" x2="286.7" y2="232.0" stroke="#eff2f5" stroke-width="1"/>
 <text x="36.0" y="235.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">40</text>
-<path d="M43.00,420.00 V361.98 A3.08,3.08 0 0 1 46.08,358.90 H46.08 A3.08,3.08 0 0 1 49.16,361.98 V420.00 Z" fill="#257de0"><title>23 Nov 2026: 13 page views</title></path>
-<path d="M51.16,420.00 V380.78 A3.08,3.08 0 0 1 54.23,377.70 H54.23 A3.08,3.08 0 0 1 57.31,380.78 V420.00 Z" fill="#257de0"><title>24 Nov 2026: 9 page views</title></path>
-<path d="M59.31,420.00 V394.88 A3.08,3.08 0 0 1 62.39,391.80 H62.39 A3.08,3.08 0 0 1 65.47,394.88 V420.00 Z" fill="#257de0"><title>25 Nov 2026: 6 page views</title></path>
-<path d="M67.47,420.00 V380.78 A3.08,3.08 0 0 1 70.54,377.70 H70.54 A3.08,3.08 0 0 1 73.62,380.78 V420.00 Z" fill="#257de0"><title>26 Nov 2026: 9 page views</title></path>
-<path d="M75.62,420.00 V418.38 A3.08,3.08 0 0 1 78.70,415.30 H78.70 A3.08,3.08 0 0 1 81.78,418.38 V420.00 Z" fill="#257de0"><title>27 Nov 2026: 1 page view</title></path>
-<path d="M83.78,420.00 V418.38 A3.08,3.08 0 0 1 86.86,415.30 H86.86 A3.08,3.08 0 0 1 89.93,418.38 V420.00 Z" fill="#257de0"><title>28 Nov 2026: 1 page view</title></path>
-<path d="M91.93,420.00 V385.48 A3.08,3.08 0 0 1 95.01,382.40 H95.01 A3.08,3.08 0 0 1 98.09,385.48 V420.00 Z" fill="#257de0"><title>29 Nov 2026: 8 page views</title></path>
-<path d="M100.09,420.00 V418.38 A3.08,3.08 0 0 1 103.17,415.30 H103.17 A3.08,3.08 0 0 1 106.24,418.38 V420.00 Z" fill="#257de0"><title>30 Nov 2026: 1 page view</title></path>
-<path d="M108.24,420.00 V399.58 A3.08,3.08 0 0 1 111.32,396.50 H111.32 A3.08,3.08 0 0 1 114.40,399.58 V420.00 Z" fill="#257de0"><title>1 Dec 2026: 5 page views</title></path>
-<path d="M116.40,420.00 V404.28 A3.08,3.08 0 0 1 119.48,401.20 H119.48 A3.08,3.08 0 0 1 122.56,404.28 V420.00 Z" fill="#257de0"><title>2 Dec 2026: 4 page views</title></path>
-<path d="M124.56,420.00 V338.48 A3.08,3.08 0 0 1 127.63,335.40 H127.63 A3.08,3.08 0 0 1 130.71,338.48 V420.00 Z" fill="#257de0"><title>3 Dec 2026: 18 page views</title></path>
-<path d="M132.71,420.00 V371.38 A3.08,3.08 0 0 1 135.79,368.30 H135.79 A3.08,3.08 0 0 1 138.87,371.38 V420.00 Z" fill="#257de0"><title>4 Dec 2026: 11 page views</title></path>
-<path d="M140.87,420.00 V263.28 A3.08,3.08 0 0 1 143.94,260.20 H143.94 A3.08,3.08 0 0 1 147.02,263.28 V420.00 Z" fill="#257de0"><title>5 Dec 2026: 34 page views</title></path>
-<path d="M149.02,420.00 V258.58 A3.08,3.08 0 0 1 152.10,255.50 H152.10 A3.08,3.08 0 0 1 155.18,258.58 V420.00 Z" fill="#257de0"><title>6 Dec 2026: 35 page views</title></path>
-<path d="M157.18,420.00 V413.68 A3.08,3.08 0 0 1 160.26,410.60 H160.26 A3.08,3.08 0 0 1 163.33,413.68 V420.00 Z" fill="#257de0"><title>7 Dec 2026: 2 page views</title></path>
-<path d="M165.33,420.00 V399.58 A3.08,3.08 0 0 1 168.41,396.50 H168.41 A3.08,3.08 0 0 1 171.49,399.58 V420.00 Z" fill="#257de0"><title>8 Dec 2026: 5 page views</title></path>
-<path d="M173.49,420.00 V413.68 A3.08,3.08 0 0 1 176.57,410.60 H176.57 A3.08,3.08 0 0 1 179.64,413.68 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 2 page views</title></path>
-<path d="M181.64,420.00 V418.38 A3.08,3.08 0 0 1 184.72,415.30 H184.72 A3.08,3.08 0 0 1 187.80,418.38 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 1 page view</title></path>
-<path d="M189.80,420.00 V418.38 A3.08,3.08 0 0 1 192.88,415.30 H192.88 A3.08,3.08 0 0 1 195.96,418.38 V420.00 Z" fill="#257de0"><title>11 Dec 2026: 1 page view</title></path>
-<path d="M206.11,420.00 V390.18 A3.08,3.08 0 0 1 209.19,387.10 H209.19 A3.08,3.08 0 0 1 212.27,390.18 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 7 page views</title></path>
-<path d="M214.27,420.00 V408.98 A3.08,3.08 0 0 1 217.34,405.90 H217.34 A3.08,3.08 0 0 1 220.42,408.98 V420.00 Z" fill="#257de0"><title>14 Dec 2026: 3 page views</title></path>
-<path d="M222.42,420.00 V380.78 A3.08,3.08 0 0 1 225.50,377.70 H225.50 A3.08,3.08 0 0 1 228.58,380.78 V420.00 Z" fill="#257de0"><title>15 Dec 2026: 9 page views</title></path>
-<path d="M230.58,420.00 V418.38 A3.08,3.08 0 0 1 233.66,415.30 H233.66 A3.08,3.08 0 0 1 236.73,418.38 V420.00 Z" fill="#257de0"><title>16 Dec 2026: 1 page view</title></path>
-<path d="M238.73,420.00 V394.88 A3.08,3.08 0 0 1 241.81,391.80 H241.81 A3.08,3.08 0 0 1 244.89,394.88 V420.00 Z" fill="#257de0"><title>17 Dec 2026: 6 page views</title></path>
-<path d="M246.89,420.00 V366.68 A3.08,3.08 0 0 1 249.97,363.60 H249.97 A3.08,3.08 0 0 1 253.04,366.68 V420.00 Z" fill="#257de0"><title>18 Dec 2026: 12 page views</title></path>
-<path d="M255.04,420.00 V418.38 A3.08,3.08 0 0 1 258.12,415.30 H258.12 A3.08,3.08 0 0 1 261.20,418.38 V420.00 Z" fill="#257de0"><title>19 Dec 2026: 1 page view</title></path>
-<path d="M263.20,420.00 V408.98 A3.08,3.08 0 0 1 266.28,405.90 H266.28 A3.08,3.08 0 0 1 269.36,408.98 V420.00 Z" fill="#257de0"><title>20 Dec 2026: 3 page views</title></path>
-<path d="M271.36,420.00 V408.98 A3.08,3.08 0 0 1 274.43,405.90 H274.43 A3.08,3.08 0 0 1 277.51,408.98 V420.00 Z" fill="#257de0"><title>21 Dec 2026: 3 page views</title></path>
-<path d="M279.51,420.00 V324.38 A3.08,3.08 0 0 1 282.59,321.30 H282.59 A3.08,3.08 0 0 1 285.67,324.38 V420.00 Z" fill="#257de0"><title>22 Dec 2026: 21 page views</title></path>
-<text x="152.1" y="249.5" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">35</text>
-<text x="42.0" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">23 Nov</text>
-<text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">22 Dec</text>
+<path d="M43.00,420.00 V394.88 A3.08,3.08 0 0 1 46.08,391.80 H46.08 A3.08,3.08 0 0 1 49.16,394.88 V420.00 Z" fill="#257de0"><title>25 Nov 2026: 6 page views</title></path>
+<path d="M51.16,420.00 V380.78 A3.08,3.08 0 0 1 54.23,377.70 H54.23 A3.08,3.08 0 0 1 57.31,380.78 V420.00 Z" fill="#257de0"><title>26 Nov 2026: 9 page views</title></path>
+<path d="M59.31,420.00 V418.38 A3.08,3.08 0 0 1 62.39,415.30 H62.39 A3.08,3.08 0 0 1 65.47,418.38 V420.00 Z" fill="#257de0"><title>27 Nov 2026: 1 page view</title></path>
+<path d="M67.47,420.00 V418.38 A3.08,3.08 0 0 1 70.54,415.30 H70.54 A3.08,3.08 0 0 1 73.62,418.38 V420.00 Z" fill="#257de0"><title>28 Nov 2026: 1 page view</title></path>
+<path d="M75.62,420.00 V385.48 A3.08,3.08 0 0 1 78.70,382.40 H78.70 A3.08,3.08 0 0 1 81.78,385.48 V420.00 Z" fill="#257de0"><title>29 Nov 2026: 8 page views</title></path>
+<path d="M83.78,420.00 V418.38 A3.08,3.08 0 0 1 86.86,415.30 H86.86 A3.08,3.08 0 0 1 89.93,418.38 V420.00 Z" fill="#257de0"><title>30 Nov 2026: 1 page view</title></path>
+<path d="M91.93,420.00 V399.58 A3.08,3.08 0 0 1 95.01,396.50 H95.01 A3.08,3.08 0 0 1 98.09,399.58 V420.00 Z" fill="#257de0"><title>1 Dec 2026: 5 page views</title></path>
+<path d="M100.09,420.00 V404.28 A3.08,3.08 0 0 1 103.17,401.20 H103.17 A3.08,3.08 0 0 1 106.24,404.28 V420.00 Z" fill="#257de0"><title>2 Dec 2026: 4 page views</title></path>
+<path d="M108.24,420.00 V338.48 A3.08,3.08 0 0 1 111.32,335.40 H111.32 A3.08,3.08 0 0 1 114.40,338.48 V420.00 Z" fill="#257de0"><title>3 Dec 2026: 18 page views</title></path>
+<path d="M116.40,420.00 V371.38 A3.08,3.08 0 0 1 119.48,368.30 H119.48 A3.08,3.08 0 0 1 122.56,371.38 V420.00 Z" fill="#257de0"><title>4 Dec 2026: 11 page views</title></path>
+<path d="M124.56,420.00 V263.28 A3.08,3.08 0 0 1 127.63,260.20 H127.63 A3.08,3.08 0 0 1 130.71,263.28 V420.00 Z" fill="#257de0"><title>5 Dec 2026: 34 page views</title></path>
+<path d="M132.71,420.00 V258.58 A3.08,3.08 0 0 1 135.79,255.50 H135.79 A3.08,3.08 0 0 1 138.87,258.58 V420.00 Z" fill="#257de0"><title>6 Dec 2026: 35 page views</title></path>
+<path d="M140.87,420.00 V413.68 A3.08,3.08 0 0 1 143.94,410.60 H143.94 A3.08,3.08 0 0 1 147.02,413.68 V420.00 Z" fill="#257de0"><title>7 Dec 2026: 2 page views</title></path>
+<path d="M149.02,420.00 V399.58 A3.08,3.08 0 0 1 152.10,396.50 H152.10 A3.08,3.08 0 0 1 155.18,399.58 V420.00 Z" fill="#257de0"><title>8 Dec 2026: 5 page views</title></path>
+<path d="M157.18,420.00 V413.68 A3.08,3.08 0 0 1 160.26,410.60 H160.26 A3.08,3.08 0 0 1 163.33,413.68 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 2 page views</title></path>
+<path d="M165.33,420.00 V418.38 A3.08,3.08 0 0 1 168.41,415.30 H168.41 A3.08,3.08 0 0 1 171.49,418.38 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 1 page view</title></path>
+<path d="M173.49,420.00 V418.38 A3.08,3.08 0 0 1 176.57,415.30 H176.57 A3.08,3.08 0 0 1 179.64,418.38 V420.00 Z" fill="#257de0"><title>11 Dec 2026: 1 page view</title></path>
+<path d="M189.80,420.00 V390.18 A3.08,3.08 0 0 1 192.88,387.10 H192.88 A3.08,3.08 0 0 1 195.96,390.18 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 7 page views</title></path>
+<path d="M197.96,420.00 V408.98 A3.08,3.08 0 0 1 201.03,405.90 H201.03 A3.08,3.08 0 0 1 204.11,408.98 V420.00 Z" fill="#257de0"><title>14 Dec 2026: 3 page views</title></path>
+<path d="M206.11,420.00 V380.78 A3.08,3.08 0 0 1 209.19,377.70 H209.19 A3.08,3.08 0 0 1 212.27,380.78 V420.00 Z" fill="#257de0"><title>15 Dec 2026: 9 page views</title></path>
+<path d="M214.27,420.00 V418.38 A3.08,3.08 0 0 1 217.34,415.30 H217.34 A3.08,3.08 0 0 1 220.42,418.38 V420.00 Z" fill="#257de0"><title>16 Dec 2026: 1 page view</title></path>
+<path d="M222.42,420.00 V394.88 A3.08,3.08 0 0 1 225.50,391.80 H225.50 A3.08,3.08 0 0 1 228.58,394.88 V420.00 Z" fill="#257de0"><title>17 Dec 2026: 6 page views</title></path>
+<path d="M230.58,420.00 V366.68 A3.08,3.08 0 0 1 233.66,363.60 H233.66 A3.08,3.08 0 0 1 236.73,366.68 V420.00 Z" fill="#257de0"><title>18 Dec 2026: 12 page views</title></path>
+<path d="M238.73,420.00 V418.38 A3.08,3.08 0 0 1 241.81,415.30 H241.81 A3.08,3.08 0 0 1 244.89,418.38 V420.00 Z" fill="#257de0"><title>19 Dec 2026: 1 page view</title></path>
+<path d="M246.89,420.00 V408.98 A3.08,3.08 0 0 1 249.97,405.90 H249.97 A3.08,3.08 0 0 1 253.04,408.98 V420.00 Z" fill="#257de0"><title>20 Dec 2026: 3 page views</title></path>
+<path d="M255.04,420.00 V408.98 A3.08,3.08 0 0 1 258.12,405.90 H258.12 A3.08,3.08 0 0 1 261.20,408.98 V420.00 Z" fill="#257de0"><title>21 Dec 2026: 3 page views</title></path>
+<path d="M263.20,420.00 V324.38 A3.08,3.08 0 0 1 266.28,321.30 H266.28 A3.08,3.08 0 0 1 269.36,324.38 V420.00 Z" fill="#257de0"><title>22 Dec 2026: 21 page views</title></path>
+<path d="M271.36,420.00 V310.28 A3.08,3.08 0 0 1 274.43,307.20 H274.43 A3.08,3.08 0 0 1 277.51,310.28 V420.00 Z" fill="#257de0"><title>23 Dec 2026: 24 page views</title></path>
+<path d="M279.51,420.00 V404.28 A3.08,3.08 0 0 1 282.59,401.20 H282.59 A3.08,3.08 0 0 1 285.67,404.28 V420.00 Z" fill="#257de0"><title>24 Dec 2026: 4 page views</title></path>
+<text x="135.8" y="249.5" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">35</text>
+<text x="42.0" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">25 Nov</text>
+<text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">24 Dec</text>
 <text x="318.7" y="190.0" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Clones</text>
 <text x="318.7" y="207.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">per day, last 30 days</text>
 <line x1="354.7" y1="420.0" x2="581.3" y2="420.0" stroke="#d1d9e0" stroke-width="1"/>
@@ -81,56 +81,56 @@
 <text x="348.7" y="298.2" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">1,000</text>
 <line x1="354.7" y1="232.0" x2="581.3" y2="232.0" stroke="#eff2f5" stroke-width="1"/>
 <text x="348.7" y="235.5" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">1,500</text>
-<path d="M355.67,420.00 V263.23 A2.78,2.78 0 0 1 358.44,260.45 H358.44 A2.78,2.78 0 0 1 361.22,263.23 V420.00 Z" fill="#257de0"><title>23 Nov 2026: 1,273 clones</title></path>
-<path d="M363.22,420.00 V335.17 A2.78,2.78 0 0 1 366.00,332.39 H366.00 A2.78,2.78 0 0 1 368.78,335.17 V420.00 Z" fill="#257de0"><title>24 Nov 2026: 699 clones</title></path>
-<path d="M370.78,420.00 V397.46 A2.78,2.78 0 0 1 373.56,394.68 H373.56 A2.78,2.78 0 0 1 376.33,397.46 V420.00 Z" fill="#257de0"><title>25 Nov 2026: 202 clones</title></path>
-<path d="M378.33,420.00 V407.61 A2.78,2.78 0 0 1 381.11,404.83 H381.11 A2.78,2.78 0 0 1 383.89,407.61 V420.00 Z" fill="#257de0"><title>26 Nov 2026: 121 clones</title></path>
-<path d="M385.89,420.00 V405.36 A2.78,2.78 0 0 1 388.67,402.58 H388.67 A2.78,2.78 0 0 1 391.44,405.36 V420.00 Z" fill="#257de0"><title>27 Nov 2026: 139 clones</title></path>
-<path d="M393.44,420.00 V407.86 A2.78,2.78 0 0 1 396.22,405.09 H396.22 A2.78,2.78 0 0 1 399.00,407.86 V420.00 Z" fill="#257de0"><title>28 Nov 2026: 119 clones</title></path>
-<path d="M401.00,420.00 V403.10 A2.78,2.78 0 0 1 403.78,400.32 H403.78 A2.78,2.78 0 0 1 406.56,403.10 V420.00 Z" fill="#257de0"><title>29 Nov 2026: 157 clones</title></path>
-<path d="M408.56,420.00 V405.61 A2.78,2.78 0 0 1 411.33,402.83 H411.33 A2.78,2.78 0 0 1 414.11,405.61 V420.00 Z" fill="#257de0"><title>30 Nov 2026: 137 clones</title></path>
-<path d="M416.11,420.00 V415.63 A2.78,2.78 0 0 1 418.89,412.86 H418.89 A2.78,2.78 0 0 1 421.67,415.63 V420.00 Z" fill="#257de0"><title>1 Dec 2026: 57 clones</title></path>
-<path d="M423.67,420.00 V413.00 A2.78,2.78 0 0 1 426.44,410.22 H426.44 A2.78,2.78 0 0 1 429.22,413.00 V420.00 Z" fill="#257de0"><title>2 Dec 2026: 78 clones</title></path>
-<path d="M431.22,420.00 V388.31 A2.78,2.78 0 0 1 434.00,385.53 H434.00 A2.78,2.78 0 0 1 436.78,388.31 V420.00 Z" fill="#257de0"><title>3 Dec 2026: 275 clones</title></path>
-<path d="M438.78,420.00 V397.84 A2.78,2.78 0 0 1 441.56,395.06 H441.56 A2.78,2.78 0 0 1 444.33,397.84 V420.00 Z" fill="#257de0"><title>4 Dec 2026: 199 clones</title></path>
-<path d="M446.33,420.00 V341.69 A2.78,2.78 0 0 1 449.11,338.91 H449.11 A2.78,2.78 0 0 1 451.89,341.69 V420.00 Z" fill="#257de0"><title>5 Dec 2026: 647 clones</title></path>
-<path d="M453.89,420.00 V332.04 A2.78,2.78 0 0 1 456.67,329.26 H456.67 A2.78,2.78 0 0 1 459.44,332.04 V420.00 Z" fill="#257de0"><title>6 Dec 2026: 724 clones</title></path>
-<path d="M461.44,420.00 V375.53 A2.78,2.78 0 0 1 464.22,372.75 H464.22 A2.78,2.78 0 0 1 467.00,375.53 V420.00 Z" fill="#257de0"><title>7 Dec 2026: 377 clones</title></path>
-<path d="M469.00,420.00 V357.35 A2.78,2.78 0 0 1 471.78,354.58 H471.78 A2.78,2.78 0 0 1 474.56,357.35 V420.00 Z" fill="#257de0"><title>8 Dec 2026: 522 clones</title></path>
-<path d="M476.56,420.00 V413.50 A2.78,2.78 0 0 1 479.33,410.73 H479.33 A2.78,2.78 0 0 1 482.11,413.50 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 74 clones</title></path>
-<path d="M484.11,420.00 V403.48 A2.78,2.78 0 0 1 486.89,400.70 H486.89 A2.78,2.78 0 0 1 489.67,403.48 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 154 clones</title></path>
-<path d="M491.67,420.00 V399.59 A2.78,2.78 0 0 1 494.44,396.81 H494.44 A2.78,2.78 0 0 1 497.22,399.59 V420.00 Z" fill="#257de0"><title>11 Dec 2026: 185 clones</title></path>
-<path d="M499.22,420.00 V392.32 A2.78,2.78 0 0 1 502.00,389.54 H502.00 A2.78,2.78 0 0 1 504.78,392.32 V420.00 Z" fill="#257de0"><title>12 Dec 2026: 243 clones</title></path>
-<path d="M506.78,420.00 V334.67 A2.78,2.78 0 0 1 509.56,331.89 H509.56 A2.78,2.78 0 0 1 512.33,334.67 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 703 clones</title></path>
-<path d="M514.33,420.00 V358.11 A2.78,2.78 0 0 1 517.11,355.33 H517.11 A2.78,2.78 0 0 1 519.89,358.11 V420.00 Z" fill="#257de0"><title>14 Dec 2026: 516 clones</title></path>
-<path d="M521.89,420.00 V380.29 A2.78,2.78 0 0 1 524.67,377.51 H524.67 A2.78,2.78 0 0 1 527.44,380.29 V420.00 Z" fill="#257de0"><title>15 Dec 2026: 339 clones</title></path>
-<path d="M529.44,420.00 V393.95 A2.78,2.78 0 0 1 532.22,391.17 H532.22 A2.78,2.78 0 0 1 535.00,393.95 V420.00 Z" fill="#257de0"><title>16 Dec 2026: 230 clones</title></path>
-<path d="M537.00,420.00 V293.56 A2.78,2.78 0 0 1 539.78,290.78 H539.78 A2.78,2.78 0 0 1 542.56,293.56 V420.00 Z" fill="#257de0"><title>17 Dec 2026: 1,031 clones</title></path>
-<path d="M544.56,420.00 V337.93 A2.78,2.78 0 0 1 547.33,335.15 H547.33 A2.78,2.78 0 0 1 550.11,337.93 V420.00 Z" fill="#257de0"><title>18 Dec 2026: 677 clones</title></path>
-<path d="M552.11,420.00 V389.82 A2.78,2.78 0 0 1 554.89,387.04 H554.89 A2.78,2.78 0 0 1 557.67,389.82 V420.00 Z" fill="#257de0"><title>19 Dec 2026: 263 clones</title></path>
-<path d="M559.67,420.00 V388.94 A2.78,2.78 0 0 1 562.44,386.16 H562.44 A2.78,2.78 0 0 1 565.22,388.94 V420.00 Z" fill="#257de0"><title>20 Dec 2026: 270 clones</title></path>
-<path d="M567.22,420.00 V363.50 A2.78,2.78 0 0 1 570.00,360.72 H570.00 A2.78,2.78 0 0 1 572.78,363.50 V420.00 Z" fill="#257de0"><title>21 Dec 2026: 473 clones</title></path>
-<path d="M574.78,420.00 V368.51 A2.78,2.78 0 0 1 577.56,365.73 H577.56 A2.78,2.78 0 0 1 580.33,368.51 V420.00 Z" fill="#257de0"><title>22 Dec 2026: 433 clones</title></path>
-<text x="366.7" y="254.5" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">1.3K</text>
-<text x="354.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">23 Nov</text>
-<text x="581.3" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">22 Dec</text>
+<path d="M355.67,420.00 V397.46 A2.78,2.78 0 0 1 358.44,394.68 H358.44 A2.78,2.78 0 0 1 361.22,397.46 V420.00 Z" fill="#257de0"><title>25 Nov 2026: 202 clones</title></path>
+<path d="M363.22,420.00 V407.61 A2.78,2.78 0 0 1 366.00,404.83 H366.00 A2.78,2.78 0 0 1 368.78,407.61 V420.00 Z" fill="#257de0"><title>26 Nov 2026: 121 clones</title></path>
+<path d="M370.78,420.00 V405.36 A2.78,2.78 0 0 1 373.56,402.58 H373.56 A2.78,2.78 0 0 1 376.33,405.36 V420.00 Z" fill="#257de0"><title>27 Nov 2026: 139 clones</title></path>
+<path d="M378.33,420.00 V407.86 A2.78,2.78 0 0 1 381.11,405.09 H381.11 A2.78,2.78 0 0 1 383.89,407.86 V420.00 Z" fill="#257de0"><title>28 Nov 2026: 119 clones</title></path>
+<path d="M385.89,420.00 V403.10 A2.78,2.78 0 0 1 388.67,400.32 H388.67 A2.78,2.78 0 0 1 391.44,403.10 V420.00 Z" fill="#257de0"><title>29 Nov 2026: 157 clones</title></path>
+<path d="M393.44,420.00 V405.61 A2.78,2.78 0 0 1 396.22,402.83 H396.22 A2.78,2.78 0 0 1 399.00,405.61 V420.00 Z" fill="#257de0"><title>30 Nov 2026: 137 clones</title></path>
+<path d="M401.00,420.00 V415.63 A2.78,2.78 0 0 1 403.78,412.86 H403.78 A2.78,2.78 0 0 1 406.56,415.63 V420.00 Z" fill="#257de0"><title>1 Dec 2026: 57 clones</title></path>
+<path d="M408.56,420.00 V413.00 A2.78,2.78 0 0 1 411.33,410.22 H411.33 A2.78,2.78 0 0 1 414.11,413.00 V420.00 Z" fill="#257de0"><title>2 Dec 2026: 78 clones</title></path>
+<path d="M416.11,420.00 V388.31 A2.78,2.78 0 0 1 418.89,385.53 H418.89 A2.78,2.78 0 0 1 421.67,388.31 V420.00 Z" fill="#257de0"><title>3 Dec 2026: 275 clones</title></path>
+<path d="M423.67,420.00 V397.84 A2.78,2.78 0 0 1 426.44,395.06 H426.44 A2.78,2.78 0 0 1 429.22,397.84 V420.00 Z" fill="#257de0"><title>4 Dec 2026: 199 clones</title></path>
+<path d="M431.22,420.00 V341.69 A2.78,2.78 0 0 1 434.00,338.91 H434.00 A2.78,2.78 0 0 1 436.78,341.69 V420.00 Z" fill="#257de0"><title>5 Dec 2026: 647 clones</title></path>
+<path d="M438.78,420.00 V332.04 A2.78,2.78 0 0 1 441.56,329.26 H441.56 A2.78,2.78 0 0 1 444.33,332.04 V420.00 Z" fill="#257de0"><title>6 Dec 2026: 724 clones</title></path>
+<path d="M446.33,420.00 V375.53 A2.78,2.78 0 0 1 449.11,372.75 H449.11 A2.78,2.78 0 0 1 451.89,375.53 V420.00 Z" fill="#257de0"><title>7 Dec 2026: 377 clones</title></path>
+<path d="M453.89,420.00 V357.35 A2.78,2.78 0 0 1 456.67,354.58 H456.67 A2.78,2.78 0 0 1 459.44,357.35 V420.00 Z" fill="#257de0"><title>8 Dec 2026: 522 clones</title></path>
+<path d="M461.44,420.00 V413.50 A2.78,2.78 0 0 1 464.22,410.73 H464.22 A2.78,2.78 0 0 1 467.00,413.50 V420.00 Z" fill="#257de0"><title>9 Dec 2026: 74 clones</title></path>
+<path d="M469.00,420.00 V403.48 A2.78,2.78 0 0 1 471.78,400.70 H471.78 A2.78,2.78 0 0 1 474.56,403.48 V420.00 Z" fill="#257de0"><title>10 Dec 2026: 154 clones</title></path>
+<path d="M476.56,420.00 V399.59 A2.78,2.78 0 0 1 479.33,396.81 H479.33 A2.78,2.78 0 0 1 482.11,399.59 V420.00 Z" fill="#257de0"><title>11 Dec 2026: 185 clones</title></path>
+<path d="M484.11,420.00 V392.32 A2.78,2.78 0 0 1 486.89,389.54 H486.89 A2.78,2.78 0 0 1 489.67,392.32 V420.00 Z" fill="#257de0"><title>12 Dec 2026: 243 clones</title></path>
+<path d="M491.67,420.00 V334.67 A2.78,2.78 0 0 1 494.44,331.89 H494.44 A2.78,2.78 0 0 1 497.22,334.67 V420.00 Z" fill="#257de0"><title>13 Dec 2026: 703 clones</title></path>
+<path d="M499.22,420.00 V358.11 A2.78,2.78 0 0 1 502.00,355.33 H502.00 A2.78,2.78 0 0 1 504.78,358.11 V420.00 Z" fill="#257de0"><title>14 Dec 2026: 516 clones</title></path>
+<path d="M506.78,420.00 V380.29 A2.78,2.78 0 0 1 509.56,377.51 H509.56 A2.78,2.78 0 0 1 512.33,380.29 V420.00 Z" fill="#257de0"><title>15 Dec 2026: 339 clones</title></path>
+<path d="M514.33,420.00 V393.95 A2.78,2.78 0 0 1 517.11,391.17 H517.11 A2.78,2.78 0 0 1 519.89,393.95 V420.00 Z" fill="#257de0"><title>16 Dec 2026: 230 clones</title></path>
+<path d="M521.89,420.00 V293.56 A2.78,2.78 0 0 1 524.67,290.78 H524.67 A2.78,2.78 0 0 1 527.44,293.56 V420.00 Z" fill="#257de0"><title>17 Dec 2026: 1,031 clones</title></path>
+<path d="M529.44,420.00 V337.93 A2.78,2.78 0 0 1 532.22,335.15 H532.22 A2.78,2.78 0 0 1 535.00,337.93 V420.00 Z" fill="#257de0"><title>18 Dec 2026: 677 clones</title></path>
+<path d="M537.00,420.00 V389.82 A2.78,2.78 0 0 1 539.78,387.04 H539.78 A2.78,2.78 0 0 1 542.56,389.82 V420.00 Z" fill="#257de0"><title>19 Dec 2026: 263 clones</title></path>
+<path d="M544.56,420.00 V388.94 A2.78,2.78 0 0 1 547.33,386.16 H547.33 A2.78,2.78 0 0 1 550.11,388.94 V420.00 Z" fill="#257de0"><title>20 Dec 2026: 270 clones</title></path>
+<path d="M552.11,420.00 V363.50 A2.78,2.78 0 0 1 554.89,360.72 H554.89 A2.78,2.78 0 0 1 557.67,363.50 V420.00 Z" fill="#257de0"><title>21 Dec 2026: 473 clones</title></path>
+<path d="M559.67,420.00 V368.51 A2.78,2.78 0 0 1 562.44,365.73 H562.44 A2.78,2.78 0 0 1 565.22,368.51 V420.00 Z" fill="#257de0"><title>22 Dec 2026: 433 clones</title></path>
+<path d="M567.22,420.00 V349.08 A2.78,2.78 0 0 1 570.00,346.30 H570.00 A2.78,2.78 0 0 1 572.78,349.08 V420.00 Z" fill="#257de0"><title>23 Dec 2026: 588 clones</title></path>
+<path d="M574.78,420.00 V388.31 A2.78,2.78 0 0 1 577.56,385.53 H577.56 A2.78,2.78 0 0 1 580.33,388.31 V420.00 Z" fill="#257de0"><title>24 Dec 2026: 275 clones</title></path>
+<text x="524.7" y="284.8" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">1K</text>
+<text x="354.7" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="start">25 Nov</text>
+<text x="581.3" y="436.0" font-size="10" font-weight="400" fill="#59636e" text-anchor="end">24 Dec</text>
 <text x="613.3" y="190.0" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Most viewed repositories</text>
 <text x="613.3" y="207.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">page views, last 30 days</text>
 <text x="613.3" y="238.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">vignettes</text>
-<path d="M613.33,245.00 H850.80 A4.00,4.00 0 0 1 854.80,249.00 V251.00 A4.00,4.00 0 0 1 850.80,255.00 H613.33 Z" fill="#257de0"><title>vignettes: 49 page views</title></path>
-<text x="860.8" y="254.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">49</text>
-<text x="613.3" y="278.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rwf</text>
-<path d="M613.33,285.00 H747.31 A4.00,4.00 0 0 1 751.31,289.00 V291.00 A4.00,4.00 0 0 1 747.31,295.00 H613.33 Z" fill="#257de0"><title>rwf: 28 page views</title></path>
-<text x="757.3" y="294.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">28</text>
-<text x="613.3" y="318.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">sedzinfo</text>
-<path d="M613.33,325.00 H747.31 A4.00,4.00 0 0 1 751.31,329.00 V331.00 A4.00,4.00 0 0 1 747.31,335.00 H613.33 Z" fill="#257de0"><title>sedzinfo: 28 page views</title></path>
-<text x="757.3" y="334.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">28</text>
+<path d="M613.33,245.00 H850.80 A4.00,4.00 0 0 1 854.80,249.00 V251.00 A4.00,4.00 0 0 1 850.80,255.00 H613.33 Z" fill="#257de0"><title>vignettes: 41 page views</title></path>
+<text x="860.8" y="254.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">41</text>
+<text x="613.3" y="278.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">pgpuzzles</text>
+<path d="M613.33,285.00 H774.24 A4.00,4.00 0 0 1 778.24,289.00 V291.00 A4.00,4.00 0 0 1 774.24,295.00 H613.33 Z" fill="#257de0"><title>pgpuzzles: 28 page views</title></path>
+<text x="784.2" y="294.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">28</text>
+<text x="613.3" y="318.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rwf</text>
+<path d="M613.33,325.00 H774.24 A4.00,4.00 0 0 1 778.24,329.00 V331.00 A4.00,4.00 0 0 1 774.24,335.00 H613.33 Z" fill="#257de0"><title>rwf: 28 page views</title></path>
+<text x="784.2" y="334.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">28</text>
 <text x="613.3" y="358.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rghcard</text>
-<path d="M613.33,365.00 H737.46 A4.00,4.00 0 0 1 741.46,369.00 V371.00 A4.00,4.00 0 0 1 737.46,375.00 H613.33 Z" fill="#257de0"><title>rghcard: 26 page views</title></path>
-<text x="747.5" y="374.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">26</text>
-<text x="613.3" y="398.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">rsnp</text>
-<path d="M613.33,405.00 H727.60 A4.00,4.00 0 0 1 731.60,409.00 V411.00 A4.00,4.00 0 0 1 727.60,415.00 H613.33 Z" fill="#257de0"><title>rsnp: 24 page views</title></path>
-<text x="737.6" y="414.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">24</text>
+<path d="M613.33,365.00 H762.46 A4.00,4.00 0 0 1 766.46,369.00 V371.00 A4.00,4.00 0 0 1 762.46,375.00 H613.33 Z" fill="#257de0"><title>rghcard: 26 page views</title></path>
+<text x="772.5" y="374.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">26</text>
+<text x="613.3" y="398.0" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">sedzinfo</text>
+<path d="M613.33,405.00 H762.46 A4.00,4.00 0 0 1 766.46,409.00 V411.00 A4.00,4.00 0 0 1 762.46,415.00 H613.33 Z" fill="#257de0"><title>sedzinfo: 26 page views</title></path>
+<text x="772.5" y="414.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">26</text>
 <text x="24.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">Clones include automated ones: GitHub Actions runs, package builders, app deployments.</text>
-<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">rghcard · updated 25 Dec 2026</text>
+<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">rghcard · updated 26 Dec 2026</text>
 </svg>
