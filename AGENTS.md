@@ -258,6 +258,8 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
 - Plots fill the text width: `quarto/_shared/_figures.yml` makes them 7 in wide. In a chunk, change
   only `fig.height`. Hand-made ggplots use `base_size` 10 or more, text size 8 or more and
   `geom_text` size 2.8 or more.
+- Axis titles are lowercase, apart from names and acronyms: "father's height (inches)", "growth
+  of real GDP (%)".
 - The front matter of a page has only `title`, `description` and `author`. The one exception is
   `toc-depth: 4` on the six `cat_irt_eap/eap_*.Rmd` pages: it keeps their `####` headings in the
   table of contents.
