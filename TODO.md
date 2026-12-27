@@ -38,10 +38,9 @@ Line numbers as of 2026-12-27.
 - **READMEs against the layout of 2026-12-17** (AGENTS.md, lines 162-171), from the 13 package
   READMEs in `~/GitHub`:
   - Titles: the layout asks for `# name: what it is`, as golemcat, golemmarkets, rghcard and
-    rrlpm have it. rwf's README has only its name, and covid, golemcrypto, golemenviro,
-    golemeurostat, golemirt, golemstockindices, golemworldbank and rsnp have a title without
-    the name (`# Crypto Time Series Analyzer`).
-  - golemenviro and golemeurostat call their features `## Tabs`; rrlpm has `## How it works` and
+    rrlpm have it. rwf's README has only its name, and covid, golemenviro, golemirt,
+    golemworldbank and rsnp have a title without the name (`# Standard Normal Plot`).
+  - golemenviro calls its features `## Tabs`; rrlpm has `## How it works` and
     `## Example` where the layout has `## Features` and `## Usage`.
   - `## Contributing` (golemcrypto, golemirt, golemstockindices) and `## License` (golemmarkets,
     rrlpm) have no place in the layout.
@@ -65,8 +64,6 @@ Line numbers as of 2026-12-27.
     rename breaks dispatch.
   - Names that were not on the sheet: the `TODO.md` of golemcrypto, golemmarkets and
     golemstockindices lists them, for you to decide.
-  - The vignettes keep a copy of golemworldbank's `indicator_change()` under the old name (see
-    the vignettes' `TODO.md`).
 - **Addresses against the rule of 2026-12-17** (AGENTS.md, lines 185-193), checked in the 23
   repositories of my own in `~/GitHub` and in rexplainerdashboard. Left to do:
   - rexplainerdashboard (on GitHub only): its DESCRIPTION gives the Evalion address, and its
