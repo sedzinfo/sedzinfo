@@ -34,6 +34,8 @@ applies only there.
 - Every repository has a `.gitignore`, even if nothing in it needs ignoring, and it lists `.RData`
   and `.Rhistory`, so R session files are never committed. A new repository gets both lines too.
   When a `.gitignore` is missing, or lacks one of these lines, add it without asking.
+- My code is in `~/Documents/GitHub`: look only there. Don't list, search or read my other folders
+  and drives unless I explicitly tell you to: it wastes time.
 
 ## R code
 
