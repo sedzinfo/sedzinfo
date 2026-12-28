@@ -78,8 +78,8 @@ Line numbers as of 2026-12-27.
   - `TODO.md` goes on the site: pkgdown makes a page of every `.md` file at the root but README,
     LICENSE, NEWS and `cran-comments.md` (`pkgdown:::package_mds()`), whatever `.Rbuildignore`
     says. So `TODO.md` becomes `docs/TODO.html` (and `docs/TODO.md`), in `sitemap.xml` and the
-    site's search. Nine sites publish it: covid, golemcat, golemcrypto, golemenviro,
-    golemeurostat, golemirt, golemworldbank, rghcard and rsnp. golemmarkets, rexplainerdashboard
+    site's search. Ten sites publish it: covid, golemcat, golemcrypto, golemenviro,
+    golemeurostat, golemirt, golemworldbank, rexplainerdashboard, rghcard and rsnp. golemmarkets
     and rrlpm have it in `docs/` but no live site. To leave it out, copy `redirects:` from
     golemstockindices' `_pkgdown.yml`: it makes the page a link to the home page and keeps it out
     of the sitemap and the search. Then delete `docs/TODO.md` once, and after a
