@@ -79,13 +79,13 @@ Line numbers as of 2026-12-28.
   - `TODO.md` goes on the site: pkgdown makes a page of every `.md` file at the root but README,
     LICENSE, NEWS and `cran-comments.md` (`pkgdown:::package_mds()`), whatever `.Rbuildignore`
     says. So `TODO.md` becomes `docs/TODO.html` (and `docs/TODO.md`), in `sitemap.xml` and the
-    site's search. Ten sites publish it: covid, golemcat, golemcrypto, golemenviro,
-    golemeurostat, golemirt, golemworldbank, rexplainerdashboard, rghcard and rsnp. golemmarkets
-    and rrlpm have it in `docs/` but no live site. To leave it out, copy `redirects:` from
+    site's search. Nine sites publish it: covid, golemcat, golemcrypto, golemenviro,
+    golemeurostat, golemirt, rexplainerdashboard, rghcard and rsnp. golemmarkets and rrlpm have
+    it in `docs/` but no live site. To leave it out, copy `redirects:` from
     golemstockindices' `_pkgdown.yml`: it makes the page a link to the home page and keeps it out
     of the sitemap and the search. Then delete `docs/TODO.md` once, and after a
     `pkgdown::build_home()` alone, run `pkgdown::build_redirects()` too. Decide for which sites.
-    golemcrypto and golemworldbank have an item on it in their `TODO.md`.
+    golemcrypto has an item on it in its `TODO.md`.
   - The pages of removed topics stay in `docs/reference/`, as they did after the renames until
     the rebuild of 2026-12-17 deleted them. `pkgdown::clean_site()` before `build_site()` would
     start `docs/` from nothing each time; it keeps only `CNAME` and `dev/`, so a file put in
