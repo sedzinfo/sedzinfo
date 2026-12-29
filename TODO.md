@@ -25,10 +25,10 @@ Line numbers as of 2026-12-28.
 ## Across repositories
 
 - **Long example lines of internal helpers**: AGENTS.md limits the lines of `@examples` to 80
-  characters (lines 42-47). In functions with `@noRd`, 38 lines are longer (2026-12-26):
-  golemeurostat 13, golemmarkets 8, golemstockindices 5, golemirt 4, golemcat, golemcrypto,
-  golemenviro and golemworldbank 2 each. They are in no help page or PDF manual. Decide whether
-  to break them now, or each one when its function changes.
+  characters (lines 42-47). In functions with `@noRd`, 31 lines are longer (2026-12-29):
+  golemeurostat 13, golemmarkets 6, golemirt 4, golemcat, golemenviro, golemstockindices and
+  golemworldbank 2 each. They are in no help page or PDF manual. Decide whether to break them
+  now, or each one when its function changes.
 - **License fields**: AGENTS.md says GPL-3, and most packages give `License: GPL-3`, but rwf gives
   `GPL (>= 3)` (GPL-3 or any later version) and irtempirical `GPL (>= 2) + file LICENSE`. Check
   why irtempirical differs before changing it.
@@ -62,8 +62,9 @@ Line numbers as of 2026-12-28.
     one script for rwf (`working_functions` and tests), pwf and the vignettes' copies; then the
     tests, R CMD check, and `generate_package.R` for rwf. No package has S3 methods, so no
     rename breaks dispatch.
-  - Names that were not on the sheet: the `TODO.md` of golemcrypto, golemmarkets and
-    golemstockindices lists them, for you to decide.
+  - Names that were not on the sheet, for you to decide: `about_text()` of golemenviro, which is
+    `get_about_text()` in golemcrypto and golemstockindices, and the arguments and objects that
+    the `TODO.md` of golemstockindices and golemmarkets list.
 - **Addresses against the rule of 2026-12-17** (AGENTS.md, lines 185-193), checked in the 23
   repositories of my own in `~/GitHub` and in rexplainerdashboard. Left to do:
   - rexplainerdashboard (on GitHub only): its DESCRIPTION gives the Evalion address, and its
@@ -72,6 +73,13 @@ Line numbers as of 2026-12-28.
     evalioncode and my360.
   - golemmarkets: its own `TODO.md` lists the file that still gives the old address
     (`golemindices.pdf`).
+- **Charts that stay 700 px wide in golemeurostat, golemirt and golemworldbank** (found
+  2026-12-29): leave a tab while its chart is loading, and the chart has plotly's default width
+  when you come back, on a phone about twice as wide as the screen. golemcrypto and
+  golemstockindices have a short script for it in `add_external_resources()` (`R/app_ui.R`), which
+  also works in these three when it is added to the open page. In
+  `sedzinfo.github.io/shiny/dark_mode.js`, which they load, it would work without deploying them
+  again. golemenviro loads that file too, and was not checked: it needs its Prometheus server.
 - **pkgdown builds**: each `generate_package.R` (golemmarkets' builds no site) and shell_scripts'
   `r/r_pkgdown_all.sh` run `pkgdown::build_site()` alone. With pkgdown 2.2.1 that leaves two
   problems:

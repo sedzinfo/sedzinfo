@@ -129,9 +129,9 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
     operations (`operation_and()`, `operation_or()`);
   - inside a golem package, golem's naming comes before any naming rule in this file, for example
     `app_ui()`, `app_server()`, `run_app()`, `mod_<name>_ui()` and `mod_<name>_server()`;
-  - in Shiny apps, a function that returns a piece of the page (a tag, a table, a text) is named
-    for what it returns, as Shiny does with `fluidPage()` and `actionButton()`: `shared_css()`,
-    `analytics_footer()`.
+  - in Shiny apps, a small tag that the pages share is named for what it returns, as Shiny does with
+    `fluidPage()` and `actionButton()`: `shared_css()`, `summary_card()`, `analytics_footer()`.
+    Tables and texts start with a verb: `generate_drawdown_table()`, `generate_volatility_text()`.
 
 ## Help pages (roxygen) and exports
 
