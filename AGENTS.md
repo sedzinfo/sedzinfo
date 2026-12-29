@@ -211,6 +211,9 @@ report_correlation <- function(x, y = NULL, method = "pearson", alpha = .05, fil
   first section names the colors (`--sedz-bg-dark`, `--sedz-text-dark`, `--sedz-accent-dark`,
   `--sedz-accent-light` and the others). The stylesheets of the apps use these names, not new
   color codes, and a new color gets a name there first.
+- The pkgdown sites of the packages share a stylesheet too, `sedzinfo.github.io/pkgdown/sites.css`,
+  so a change to it changes every site, with no rebuild. Each package's `pkgdown/extra.css` imports
+  it at the top; only rules for that site alone go below the import.
 - In every app, links are dark orange in light mode (`--sedz-accent-light`) and yellow in dark mode
   (`--sedz-accent-dark`). In dark mode other colored text is yellow too, but colors that tell the
   series of a chart apart stay as they are. Buttons keep each app's own color, set in R with

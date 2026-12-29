@@ -5,13 +5,13 @@ several repositories.
 
 ## AGENTS.md
 
-Line numbers as of 2026-12-27.
+Line numbers as of 2026-12-28.
 
 - **`pkg::fun()` and `@importFrom`** (line 48): they do the same job twice: with `pkg::`, listing
   the package under Imports in DESCRIPTION is enough. `@importFrom` can also hide a function of
   base R: golem's `get_golem_config()` calls `config::get()`, and `@importFrom config get` would
   turn every `get()` in the package into `config::get()`.
-- **Front matter of the vignettes pages** (line 266): three pages have a key that the rule doesn't
+- **Front matter of the vignettes pages** (line 269): three pages have a key that the rule doesn't
   allow: `lightbox` on ILLUSTRATION_BRAIN_SECTIONS and ILLUSTRATION_CHAOS (a click opens a figure
   larger), and `aliases` on ILLUSTRATION_AI_LAYOFFS (links to the page's old address still work).
   Either the pages lose these lines, or the rule allows them.
