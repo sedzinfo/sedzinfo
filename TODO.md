@@ -73,13 +73,6 @@ Line numbers as of 2026-12-28.
     evalioncode and my360.
   - golemmarkets: its own `TODO.md` lists the file that still gives the old address
     (`golemindices.pdf`).
-- **Charts that stay 700 px wide in golemeurostat, golemirt and golemworldbank** (found
-  2026-12-29): leave a tab while its chart is loading, and the chart has plotly's default width
-  when you come back, on a phone about twice as wide as the screen. golemcrypto and
-  golemstockindices have a short script for it in `add_external_resources()` (`R/app_ui.R`), which
-  also works in these three when it is added to the open page. In
-  `sedzinfo.github.io/shiny/dark_mode.js`, which they load, it would work without deploying them
-  again. golemenviro loads that file too, and was not checked: it needs its Prometheus server.
 - **pkgdown builds**: each `generate_package.R` (golemmarkets' builds no site) and shell_scripts'
   `r/r_pkgdown_all.sh` run `pkgdown::build_site()` alone. With pkgdown 2.2.1 that leaves two
   problems:
