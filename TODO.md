@@ -24,6 +24,9 @@ Line numbers as of 2026-12-28.
 
 ## Across repositories
 
+- **Descriptions on GitHub** (the About boxes, which the home page shows on its cards): golemcrypto's
+  begins with "crypto is", the old name, and those of the two 8-puzzle repositories end in
+  "A algorithms.*" in place of "A* algorithms.". rexplainerdashboard has none (its `TODO.md`).
 - **Long example lines of internal helpers**: AGENTS.md limits the lines of `@examples` to 80
   characters (lines 42-47). In functions with `@noRd`, 31 lines are longer (2026-12-29):
   golemeurostat 13, golemmarkets 6, golemirt 4, golemcat, golemenviro, golemstockindices and
