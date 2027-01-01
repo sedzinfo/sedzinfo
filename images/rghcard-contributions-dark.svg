@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="GitHub contributions of sedzinfo" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title>GitHub contributions of sedzinfo</title>
-<desc>Contributions: 5.7K (since Jul 2017), Last 12 months: 3.5K (contributions), Commits: 3K (public repositories), Current streak: 97 days (since 25 Sep), Longest streak: 97 days (25 Sep – 30 Dec), 20 Jul 2017 – 31 Dec 2026.</desc>
+<desc>Contributions: 5.7K (since Jul 2017), Last 12 months: 4.3K (contributions), Commits: 3K (public repositories), Current streak: 1 day (since 1 Jan), Longest streak: 97 days (25 Sep – 30 Dec 2026), 20 Jul 2017 – 1 Jan 2027.</desc>
 <rect x="0.5" y="0.5" width="899" height="489" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="24" y="46" font-size="20" fill="#e6edf3"><tspan font-weight="600">sedzinfo</tspan><tspan dx="7" fill="#9198a1">· GitHub contributions</tspan></text>
-<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">20 Jul 2017 – 31 Dec 2026</text>
+<text x="876.0" y="46.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">20 Jul 2017 – 1 Jan 2027</text>
 <text x="24.0" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Contributions</text>
 <text x="24.0" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">5.7K</text>
 <text x="24.0" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">since Jul 2017</text>
 <line x1="194.4" y1="76" x2="194.4" y2="146" stroke="#3d444d" stroke-width="1"/>
 <text x="210.4" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Last 12 months</text>
-<text x="210.4" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">3.5K</text>
+<text x="210.4" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">4.3K</text>
 <text x="210.4" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">contributions</text>
 <line x1="364.8" y1="76" x2="364.8" y2="146" stroke="#3d444d" stroke-width="1"/>
 <text x="380.8" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Commits</text>
@@ -17,42 +17,42 @@
 <text x="380.8" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">public repositories</text>
 <line x1="535.2" y1="76" x2="535.2" y2="146" stroke="#3d444d" stroke-width="1"/>
 <text x="551.2" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Current streak</text>
-<text x="551.2" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">97 days</text>
-<text x="551.2" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">since 25 Sep</text>
+<text x="551.2" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">1 day</text>
+<text x="551.2" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">since 1 Jan</text>
 <line x1="705.6" y1="76" x2="705.6" y2="146" stroke="#3d444d" stroke-width="1"/>
 <text x="721.6" y="92.0" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Longest streak</text>
 <text x="721.6" y="124.0" font-size="26" font-weight="600" fill="#e6edf3" text-anchor="start">97 days</text>
-<text x="721.6" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">25 Sep – 30 Dec</text>
+<text x="721.6" y="143.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">25 Sep – 30 Dec 2026</text>
 <text x="24.0" y="190.0" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Contributions</text>
-<text x="24.0" y="207.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">per month, Dec 2025 – Nov 2026</text>
+<text x="24.0" y="207.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">per month, Jan 2026 – Dec 2026</text>
 <line x1="60.0" y1="420.0" x2="286.7" y2="420.0" stroke="#3d444d" stroke-width="1"/>
 <text x="54.0" y="423.5" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">0</text>
 <line x1="60.0" y1="326.0" x2="286.7" y2="326.0" stroke="#21262d" stroke-width="1"/>
 <text x="54.0" y="329.5" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">500</text>
 <line x1="60.0" y1="232.0" x2="286.7" y2="232.0" stroke="#21262d" stroke-width="1"/>
 <text x="54.0" y="235.5" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">1,000</text>
-<path d="M61.00,420.00 V397.49 A4.00,4.00 0 0 1 65.00,393.49 H73.89 A4.00,4.00 0 0 1 77.89,397.49 V420.00 Z" fill="#338ced"><title>Dec 2025: 141 contributions</title></path>
-<path d="M79.89,420.00 V383.77 A4.00,4.00 0 0 1 83.89,379.77 H92.78 A4.00,4.00 0 0 1 96.78,383.77 V420.00 Z" fill="#338ced"><title>Jan 2026: 214 contributions</title></path>
-<path d="M98.78,420.00 V403.13 A4.00,4.00 0 0 1 102.78,399.13 H111.67 A4.00,4.00 0 0 1 115.67,403.13 V420.00 Z" fill="#338ced"><title>Feb 2026: 111 contributions</title></path>
-<path d="M117.67,420.00 V388.09 A4.00,4.00 0 0 1 121.67,384.09 H130.56 A4.00,4.00 0 0 1 134.56,388.09 V420.00 Z" fill="#338ced"><title>Mar 2026: 191 contributions</title></path>
-<path d="M136.56,420.00 V378.69 A4.00,4.00 0 0 1 140.56,374.69 H149.44 A4.00,4.00 0 0 1 153.44,378.69 V420.00 Z" fill="#338ced"><title>Apr 2026: 241 contributions</title></path>
-<path d="M155.44,420.00 V374.37 A4.00,4.00 0 0 1 159.44,370.37 H168.33 A4.00,4.00 0 0 1 172.33,374.37 V420.00 Z" fill="#338ced"><title>May 2026: 264 contributions</title></path>
-<path d="M174.33,420.00 V356.32 A4.00,4.00 0 0 1 178.33,352.32 H187.22 A4.00,4.00 0 0 1 191.22,356.32 V420.00 Z" fill="#338ced"><title>Jun 2026: 360 contributions</title></path>
-<path d="M193.22,420.00 V377.94 A4.00,4.00 0 0 1 197.22,373.94 H206.11 A4.00,4.00 0 0 1 210.11,377.94 V420.00 Z" fill="#338ced"><title>Jul 2026: 245 contributions</title></path>
-<path d="M212.11,420.00 V417.98 A4.00,4.00 0 0 1 216.11,413.98 H225.00 A4.00,4.00 0 0 1 229.00,417.98 V420.00 Z" fill="#338ced"><title>Aug 2026: 32 contributions</title></path>
-<path d="M231.00,420.00 V402.76 A4.00,4.00 0 0 1 235.00,398.76 H243.89 A4.00,4.00 0 0 1 247.89,402.76 V420.00 Z" fill="#338ced"><title>Sep 2026: 113 contributions</title></path>
-<path d="M249.89,420.00 V296.91 A4.00,4.00 0 0 1 253.89,292.91 H262.78 A4.00,4.00 0 0 1 266.78,296.91 V420.00 Z" fill="#338ced"><title>Oct 2026: 676 contributions</title></path>
-<path d="M268.78,420.00 V254.05 A4.00,4.00 0 0 1 272.78,250.05 H281.67 A4.00,4.00 0 0 1 285.67,254.05 V420.00 Z" fill="#338ced"><title>Nov 2026: 904 contributions</title></path>
-<text x="274.7" y="244.0" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="middle">904</text>
-<text x="60.0" y="436.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="start">Dec 2025</text>
-<text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">Nov 2026</text>
+<path d="M61.00,420.00 V383.77 A4.00,4.00 0 0 1 65.00,379.77 H73.89 A4.00,4.00 0 0 1 77.89,383.77 V420.00 Z" fill="#338ced"><title>Jan 2026: 214 contributions</title></path>
+<path d="M79.89,420.00 V403.13 A4.00,4.00 0 0 1 83.89,399.13 H92.78 A4.00,4.00 0 0 1 96.78,403.13 V420.00 Z" fill="#338ced"><title>Feb 2026: 111 contributions</title></path>
+<path d="M98.78,420.00 V388.09 A4.00,4.00 0 0 1 102.78,384.09 H111.67 A4.00,4.00 0 0 1 115.67,388.09 V420.00 Z" fill="#338ced"><title>Mar 2026: 191 contributions</title></path>
+<path d="M117.67,420.00 V378.69 A4.00,4.00 0 0 1 121.67,374.69 H130.56 A4.00,4.00 0 0 1 134.56,378.69 V420.00 Z" fill="#338ced"><title>Apr 2026: 241 contributions</title></path>
+<path d="M136.56,420.00 V374.37 A4.00,4.00 0 0 1 140.56,370.37 H149.44 A4.00,4.00 0 0 1 153.44,374.37 V420.00 Z" fill="#338ced"><title>May 2026: 264 contributions</title></path>
+<path d="M155.44,420.00 V356.32 A4.00,4.00 0 0 1 159.44,352.32 H168.33 A4.00,4.00 0 0 1 172.33,356.32 V420.00 Z" fill="#338ced"><title>Jun 2026: 360 contributions</title></path>
+<path d="M174.33,420.00 V377.94 A4.00,4.00 0 0 1 178.33,373.94 H187.22 A4.00,4.00 0 0 1 191.22,377.94 V420.00 Z" fill="#338ced"><title>Jul 2026: 245 contributions</title></path>
+<path d="M193.22,420.00 V417.98 A4.00,4.00 0 0 1 197.22,413.98 H206.11 A4.00,4.00 0 0 1 210.11,417.98 V420.00 Z" fill="#338ced"><title>Aug 2026: 32 contributions</title></path>
+<path d="M212.11,420.00 V402.76 A4.00,4.00 0 0 1 216.11,398.76 H225.00 A4.00,4.00 0 0 1 229.00,402.76 V420.00 Z" fill="#338ced"><title>Sep 2026: 113 contributions</title></path>
+<path d="M231.00,420.00 V296.91 A4.00,4.00 0 0 1 235.00,292.91 H243.89 A4.00,4.00 0 0 1 247.89,296.91 V420.00 Z" fill="#338ced"><title>Oct 2026: 676 contributions</title></path>
+<path d="M249.89,420.00 V254.05 A4.00,4.00 0 0 1 253.89,250.05 H262.78 A4.00,4.00 0 0 1 266.78,254.05 V420.00 Z" fill="#338ced"><title>Nov 2026: 904 contributions</title></path>
+<path d="M268.78,420.00 V244.84 A4.00,4.00 0 0 1 272.78,240.84 H281.67 A4.00,4.00 0 0 1 285.67,244.84 V420.00 Z" fill="#338ced"><title>Dec 2026: 953 contributions</title></path>
+<text x="274.7" y="234.8" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="middle">953</text>
+<text x="60.0" y="436.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="start">Jan 2026</text>
+<text x="286.7" y="436.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="end">Dec 2026</text>
 <text x="318.7" y="190.0" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Languages by commits</text>
 <text x="318.7" y="207.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">commits per repository language</text>
-<path d="M528.33,264.01 A54.00,54.00 0 1 1 473.34,318.66 L490.34,318.77 A37.00,37.00 0 1 0 528.33,281.01 Z" fill="#198CE7"><title>R: 2,081 commits (75.1%)</title></path>
-<path d="M473.35,316.66 A54.00,54.00 0 0 1 489.34,279.63 L501.08,291.93 A37.00,37.00 0 0 0 490.35,316.77 Z" fill="#3572A5"><title>Python: 354 commits (12.8%)</title></path>
-<path d="M490.79,278.25 A54.00,54.00 0 0 1 510.92,266.55 L515.79,282.85 A37.00,37.00 0 0 0 502.53,290.55 Z" fill="#89E051"><title>Shell: 208 commits (7.5%)</title></path>
-<path d="M512.84,265.98 A54.00,54.00 0 0 1 519.26,264.61 L521.49,281.46 A37.00,37.00 0 0 0 517.71,282.27 Z" fill="#F1E05A"><title>JavaScript: 70 commits (2.5%)</title></path>
-<path d="M521.24,264.34 A54.00,54.00 0 0 1 525.23,264.04 L525.58,281.04 A37.00,37.00 0 0 0 523.47,281.20 Z" fill="#3D6117"><title>TeX: 49 commits (1.8%)</title></path>
+<path d="M528.33,264.01 A54.00,54.00 0 1 1 473.34,318.76 L490.34,318.83 A37.00,37.00 0 1 0 528.33,281.01 Z" fill="#198CE7"><title>R: 2,081 commits (75.1%)</title></path>
+<path d="M473.35,316.76 A54.00,54.00 0 0 1 489.26,279.70 L501.03,291.98 A37.00,37.00 0 0 0 490.35,316.83 Z" fill="#3572A5"><title>Python: 354 commits (12.8%)</title></path>
+<path d="M490.71,278.32 A54.00,54.00 0 0 1 510.93,266.55 L515.79,282.85 A37.00,37.00 0 0 0 502.47,290.60 Z" fill="#89E051"><title>Shell: 209 commits (7.5%)</title></path>
+<path d="M512.85,265.98 A54.00,54.00 0 0 1 519.26,264.61 L521.49,281.46 A37.00,37.00 0 0 0 517.71,282.27 Z" fill="#F1E05A"><title>JavaScript: 70 commits (2.5%)</title></path>
+<path d="M521.25,264.34 A54.00,54.00 0 0 1 525.23,264.04 L525.58,281.04 A37.00,37.00 0 0 0 523.48,281.20 Z" fill="#3D6117"><title>TeX: 49 commits (1.8%)</title></path>
 <text x="527.3" y="319.0" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="middle">2.8K</text>
 <text x="527.3" y="333.0" font-size="10" font-weight="400" fill="#9198a1" text-anchor="middle">commits</text>
 <rect x="318.7" y="258.0" width="10" height="10" rx="2" fill="#198CE7"/>
@@ -102,5 +102,5 @@
 <text x="629.3" y="377.0" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">TeX</text>
 <text x="756.0" y="377.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">5%</text>
 <text x="24.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">Contributions as the contribution graph of the GitHub profile counts them.</text>
-<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">rghcard · updated 31 Dec 2026</text>
+<text x="876.0" y="472.0" font-size="11" font-weight="400" fill="#9198a1" text-anchor="end">rghcard · updated 1 Jan 2027</text>
 </svg>
